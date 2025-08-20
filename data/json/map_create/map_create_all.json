@@ -1,0 +1,18 @@
+﻿{
+  "method": "POST",
+  "inter_path": "/sc80_gateway/map/create",
+  "title": "创建地图",
+  "data": {},
+  "required_info": [],
+  "result_info": {
+    "only_suc": {
+      "校验1说明": ["code","200"]
+    }
+  },
+  "reData": {
+    "success":true,
+    "code":200,
+    "message":"success",
+    "data": null
+  }
+}

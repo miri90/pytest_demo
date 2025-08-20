@@ -1,0 +1,26 @@
+2025-07-28 10:58:01.579 | ERROR    | util.ForRunShell:ssh_sql:144 - 发生错误: timed out
+2025-07-28 10:58:01.580 | ERROR    | util.json_util:convert_json:50 - task_create\task_create.json文件中的函数转换失败，请检查'NoneType' object has no attribute 'split'
+2025-07-28 14:10:30.305 | ERROR    | util.Assert_util:check_res_universal:139 - 选择地图,查询全部地图设置了不校验返回参数，请关注
+2025-07-28 14:10:31.440 | ERROR    | util.Assert_util:check_res_universal:139 - 选择地图,查询楼层设置了不校验返回参数，请关注
+2025-07-28 14:10:32.569 | ERROR    | util.Assert_util:check_res_universal:139 - 选择地图,查询地图名称信息设置了不校验返回参数，请关注
+2025-07-28 15:43:50.188 | ERROR    | util.ForRunShell:ssh_sql:144 - 发生错误: timed out
+2025-07-28 15:43:50.188 | ERROR    | util.json_util:convert_json:50 - nav_point\nav_point.json文件中的函数转换失败，请检查'NoneType' object has no attribute 'isdigit'
+2025-07-28 17:13:39.686 | ERROR    | __main__:read_json:28 - 'testcase1'
+2025-07-28 17:13:39.686 | ERROR    | __main__:read_json:32 - 读取json文件失败，失败文件路径D:\pyFile\XZ_Project\data\json\task_control\task_control.json
+2025-07-28 17:13:39.687 | ERROR    | __main__:read_json:33 - Expecting value: line 1 column 1 (char 0)
+2025-07-28 17:17:53.166 | ERROR    | __main__:read_json:32 - 读取json文件失败，失败文件路径D:\pyFile\XZ_Project\data\json\path_plan\path_plan.json
+2025-07-28 17:17:53.166 | ERROR    | __main__:read_json:33 - 'testcase1'
+2025-07-28 17:18:22.697 | ERROR    | __main__:read_json:28 - 'testcase1'
+2025-07-28 17:18:22.707 | ERROR    | __main__:read_json:32 - 读取json文件失败，失败文件路径D:\pyFile\XZ_Project\data\json\path_plan\path_plan.json
+2025-07-28 17:18:22.708 | ERROR    | __main__:read_json:33 - local variable 'value' referenced before assignment
+2025-07-28 17:19:11.749 | ERROR    | __main__:read_json:28 - 'testcase1'
+2025-07-28 17:19:11.749 | ERROR    | __main__:read_json:32 - 读取json文件失败，失败文件路径D:\pyFile\XZ_Project\data\json\path_plan\path_plan.json
+2025-07-28 17:19:11.750 | ERROR    | __main__:read_json:33 - Expecting value: line 1 column 1 (char 0)
+2025-07-28 17:21:13.524 | ERROR    | __main__:read_json:32 - 读取json文件失败，失败文件路径D:\pyFile\XZ_Project\data\json\path_plan\path_plan.json
+2025-07-28 17:21:13.525 | ERROR    | __main__:read_json:33 - 'testcase1'
+2025-07-28 17:22:22.236 | ERROR    | __main__:read_json:32 - 读取json文件失败，失败文件路径D:\pyFile\XZ_Project\data\json\task_control\task_control.json
+2025-07-28 17:22:22.236 | ERROR    | __main__:read_json:33 - 'test_diku'
+2025-07-28 17:23:20.635 | ERROR    | __main__:read_json:33 - 读取json文件失败，失败文件路径D:\pyFile\XZ_Project\data\json\task_control\task_control.json
+2025-07-28 17:23:20.635 | ERROR    | __main__:read_json:34 - 'test_diku'
+2025-07-28 17:23:52.083 | ERROR    | __main__:read_json:34 - 读取json文件失败，失败文件路径D:\pyFile\XZ_Project\data\json\task_control\task_control.json
+2025-07-28 17:23:52.083 | ERROR    | __main__:read_json:35 - 'test_diku'

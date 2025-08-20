@@ -1,0 +1,376 @@
+2025-04-10 13:44:11.195 | DEBUG    | util.json_util:read_json:42 - {'method': 'POST', 'inter_path': '/sc80_gateway/device/setting_set', 'title': '接口用例名', 'data': {}, 'required_info': [], 'result_info': {'only_suc': {'校验1说明': ['code', '200']}}, 'reData': {'code': '200'}}
+2025-04-10 13:44:11.196 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 13:44:11.197 | DEBUG    | util.json_util:read_json:42 - [{'title': '获取当前Mcu配置', 'data': {}, 'result_info': {'equals': {'校验1说明': ['code', '200']}}}]
+2025-04-10 13:45:23.913 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 13:47:26.995 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 13:47:27.003 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:34 - http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 13:47:27.003 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - {'accept': '*/*', 'Content-Type': 'application/json'}
+2025-04-10 13:47:27.003 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - {}
+2025-04-10 13:49:09.856 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 13:49:09.863 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:34 - http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 13:49:09.863 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - {'accept': '*/*', 'Content-Type': 'application/json'}
+2025-04-10 13:49:09.863 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - {}
+2025-04-10 13:52:55.817 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 13:52:55.831 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:34 - http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 13:52:55.831 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - {'accept': '*/*', 'Content-Type': 'application/json'}
+2025-04-10 13:52:55.832 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - {'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 13:53:17.720 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 13:53:17.737 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:34 - http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 13:53:17.737 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - {'accept': '*/*', 'Content-Type': 'application/json'}
+2025-04-10 13:53:17.738 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - {'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 13:57:05.396 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 13:57:05.412 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:34 - http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 13:57:05.412 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - {'accept': '*/*', 'Content-Type': 'application/json'}
+2025-04-10 13:57:05.412 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - {'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 13:57:05.616 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 13:57:05.617 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 13:57:05.617 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:41 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 13:57:05.617 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 13:57:47.972 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 13:57:47.984 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:34 - http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 13:57:47.984 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - {'accept': '*/*', 'Content-Type': 'application/json'}
+2025-04-10 13:57:47.985 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - {'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 13:57:48.110 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 13:57:48.111 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 13:57:48.111 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:41 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 13:57:48.112 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 13:57:48.112 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 13:57:48.112 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:00:21.787 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:00:22.018 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:00:22.018 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:00:22.019 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:00:22.019 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:00:22.019 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:00:22.019 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:00:22.450 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:00:22.450 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:00:22.451 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:00:22.451 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:00:22.452 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:00:22.452 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:01:03.123 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:01:03.285 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:01:03.285 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:01:03.285 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:01:03.287 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:01:03.288 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:01:03.289 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:01:03.966 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:01:03.967 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:01:03.967 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:01:03.967 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:01:03.968 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:01:03.968 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:03:52.494 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:03:52.656 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:03:52.656 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:03:52.657 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:03:52.658 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:03:52.658 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:03:52.659 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:03:52.842 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:03:52.843 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:03:52.844 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:03:52.844 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:03:52.845 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:03:52.846 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:04:56.174 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:04:56.349 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:04:56.350 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:04:56.350 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:04:56.350 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:04:56.351 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:04:56.351 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:04:56.358 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:60 - equals
+2025-04-10 14:05:03.720 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:05:03.894 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:05:03.895 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:05:03.895 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:05:03.895 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:05:03.896 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:05:03.896 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:05:03.901 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:60 - equals
+2025-04-10 14:05:04.319 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:05:04.319 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:05:04.319 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:05:04.320 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:05:04.321 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:05:04.321 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:05:04.326 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:60 - equals
+2025-04-10 14:05:38.024 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:05:38.230 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:05:38.230 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:05:38.231 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:05:38.231 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:05:38.231 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:05:38.231 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:05:38.238 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:60 - equals
+2025-04-10 14:05:38.238 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:61 - {'返回参数校验': ['code', 200]}
+2025-04-10 14:05:38.743 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:05:38.744 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:05:38.746 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:05:38.746 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:05:38.746 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:05:38.747 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:05:38.753 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:60 - equals
+2025-04-10 14:05:38.754 | DEBUG    | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:61 - {'返回参数校验': ['code', 200]}
+2025-04-10 14:06:40.867 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:06:41.002 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:06:41.003 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:06:41.003 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:06:41.004 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:06:41.005 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:06:41.006 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:06:41.014 | DEBUG    | util.Assert_util:check_res_unit:46 - []
+2025-04-10 14:06:41.514 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:06:41.515 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:06:41.516 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:06:41.516 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:06:41.518 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:06:41.518 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:06:41.529 | DEBUG    | util.Assert_util:check_res_unit:46 - []
+2025-04-10 14:07:36.385 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:07:36.605 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:07:36.606 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:07:36.606 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:07:36.606 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:07:36.607 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:07:36.607 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:07:36.614 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:07:36.615 | DEBUG    | util.analy_json:get_json_node_value:51 - {'success': True, 'code': 200, 'message': 'success', 'data': None}
+2025-04-10 14:07:36.615 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:07:36.616 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:07:36.616 | DEBUG    | util.analy_json:get_json_node_value:51 - True
+2025-04-10 14:07:36.616 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:07:36.616 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:07:36.617 | DEBUG    | util.analy_json:get_json_node_value:51 - 200
+2025-04-10 14:07:36.617 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:07:36.617 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:07:36.618 | DEBUG    | util.analy_json:get_json_node_value:51 - success
+2025-04-10 14:07:36.618 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:07:36.618 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:07:36.618 | DEBUG    | util.analy_json:get_json_node_value:51 - None
+2025-04-10 14:07:36.618 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:07:37.082 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:07:37.083 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:07:37.083 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:07:37.083 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:07:37.084 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:07:37.084 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:07:37.090 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:07:37.091 | DEBUG    | util.analy_json:get_json_node_value:51 - {'success': True, 'code': 200, 'message': 'success', 'data': None}
+2025-04-10 14:07:37.091 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:07:37.092 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:07:37.092 | DEBUG    | util.analy_json:get_json_node_value:51 - True
+2025-04-10 14:07:37.092 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:07:37.092 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:07:37.092 | DEBUG    | util.analy_json:get_json_node_value:51 - 200
+2025-04-10 14:07:37.092 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:07:37.093 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:07:37.093 | DEBUG    | util.analy_json:get_json_node_value:51 - success
+2025-04-10 14:07:37.093 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:07:37.093 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:07:37.093 | DEBUG    | util.analy_json:get_json_node_value:51 - None
+2025-04-10 14:07:37.093 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:13:20.179 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:14:10.569 | DEBUG    | __main__:get_json_node_only_one:72 - []
+2025-04-10 14:14:10.570 | INFO     | __main__:<module>:302 - [41]
+2025-04-10 14:14:10.570 | DEBUG    | __main__:get_json_node_only_one:72 - []
+2025-04-10 14:14:10.570 | INFO     | __main__:<module>:303 - ['国网甘肃电力xl']
+2025-04-10 14:14:17.292 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:14:17.429 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:14:17.429 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:14:17.430 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:14:17.430 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:14:17.431 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:14:17.431 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:14:17.436 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:14:17.436 | DEBUG    | util.analy_json:get_json_node_value:51 - {'success': True, 'code': 200, 'message': 'success', 'data': None}
+2025-04-10 14:14:17.436 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:14:17.437 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:14:17.437 | DEBUG    | util.analy_json:get_json_node_value:51 - True
+2025-04-10 14:14:17.437 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:14:17.437 | DEBUG    | util.analy_json:get_json_node_value:64 - value is []
+2025-04-10 14:14:17.437 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:14:17.437 | DEBUG    | util.analy_json:get_json_node_value:51 - 200
+2025-04-10 14:14:17.438 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:14:17.438 | DEBUG    | util.analy_json:get_json_node_value:64 - value is []
+2025-04-10 14:14:17.438 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:14:17.438 | DEBUG    | util.analy_json:get_json_node_value:51 - success
+2025-04-10 14:14:17.438 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:14:17.438 | DEBUG    | util.analy_json:get_json_node_value:64 - value is []
+2025-04-10 14:14:17.439 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:14:17.439 | DEBUG    | util.analy_json:get_json_node_value:51 - None
+2025-04-10 14:14:17.439 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:14:17.439 | DEBUG    | util.analy_json:get_json_node_value:64 - value is []
+2025-04-10 14:14:17.439 | DEBUG    | util.analy_json:get_json_node_value:64 - value is []
+2025-04-10 14:14:17.773 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:14:17.774 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:14:17.774 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:14:17.774 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:14:17.775 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:14:17.775 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:14:17.780 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:14:17.780 | DEBUG    | util.analy_json:get_json_node_value:51 - {'success': True, 'code': 200, 'message': 'success', 'data': None}
+2025-04-10 14:14:17.780 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:14:17.780 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:14:17.781 | DEBUG    | util.analy_json:get_json_node_value:51 - True
+2025-04-10 14:14:17.781 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:14:17.781 | DEBUG    | util.analy_json:get_json_node_value:64 - value is []
+2025-04-10 14:14:17.781 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:14:17.781 | DEBUG    | util.analy_json:get_json_node_value:51 - 200
+2025-04-10 14:14:17.781 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:14:17.781 | DEBUG    | util.analy_json:get_json_node_value:64 - value is []
+2025-04-10 14:14:17.782 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:14:17.782 | DEBUG    | util.analy_json:get_json_node_value:51 - success
+2025-04-10 14:14:17.782 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:14:17.782 | DEBUG    | util.analy_json:get_json_node_value:64 - value is []
+2025-04-10 14:14:17.782 | DEBUG    | util.analy_json:get_json_node_value:50 - data check
+2025-04-10 14:14:17.782 | DEBUG    | util.analy_json:get_json_node_value:51 - None
+2025-04-10 14:14:17.783 | DEBUG    | util.analy_json:get_json_node_value:52 - 200
+2025-04-10 14:14:17.783 | DEBUG    | util.analy_json:get_json_node_value:64 - value is []
+2025-04-10 14:14:17.783 | DEBUG    | util.analy_json:get_json_node_value:64 - value is []
+2025-04-10 14:15:24.844 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:15:24.965 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:15:24.965 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:15:24.966 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:15:24.966 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:15:24.967 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:15:24.967 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:15:25.097 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:15:25.098 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:15:25.098 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:15:25.099 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:15:25.099 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:15:25.099 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:18:20.881 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:18:21.058 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:18:21.250 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:18:21.443 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:18:21.665 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:18:21.995 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:18:22.130 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:18:22.332 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:18:22.480 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:18:22.602 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:18:22.726 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:18:22.726 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:18:22.726 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:18:22.726 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:18:22.727 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:18:22.727 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:18:22.727 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:18:22.727 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:18:22.728 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:18:22.727 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:18:22.728 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:18:22.728 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:20:49.132 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:20:49.384 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:20:49.384 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:20:49.385 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:20:49.385 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:20:49.386 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:20:49.386 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:20:49.558 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:20:49.559 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:20:49.560 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:20:49.560 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:20:49.562 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:20:49.563 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:20:49.797 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置开始用例通用校验和特有校验
+2025-04-10 14:20:49.797 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:20:49.798 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:20:49.800 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:20:49.801 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:20:49.801 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:23:28.098 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:23:28.255 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:23:28.507 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:23:28.744 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:23:28.965 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:23:29.178 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:23:29.370 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:23:29.544 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:23:29.736 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:23:29.847 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:23:29.983 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置-恢复数据开始用例通用校验和特有校验
+2025-04-10 14:23:29.983 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:23:29.983 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置-修改数据开始用例通用校验和特有校验
+2025-04-10 14:23:29.983 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置-加一个用例开始用例通用校验和特有校验
+2025-04-10 14:23:29.984 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:23:29.983 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:23:29.983 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:23:29.984 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:23:29.984 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+, 'driver_setting': {}}
+2025-04-10 14:23:29.984 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:23:29.985 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:23:29.984 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:23:29.984 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:23:29.985 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:23:29.985 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:23:29.984 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:24:53.986 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:24:54.202 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:24:54.379 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:24:54.586 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:24:54.786 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:24:54.997 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:24:55.305 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:24:55.445 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:24:55.635 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:24:55.727 | ERROR    | util.json_util:read_json:41 - D:\pyFile\XZ_Project\data\json\mcu_setting\get_setting.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-04-10 14:24:55.849 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置-加一个用例开始用例通用校验和特有校验
+2025-04-10 14:24:55.849 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:24:55.850 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:24:55.850 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:24:55.850 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:24:55.851 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:24:55.853 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置-恢复数据开始用例通用校验和特有校验
+2025-04-10 14:24:55.853 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:24:55.854 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 14:24:55.854 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:24:55.854 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:24:55.855 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 14:24:55.857 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置-修改数据开始用例通用校验和特有校验
+2025-04-10 14:24:55.857 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 14:24:55.858 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 14:24:55.858 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 14:24:55.858 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 14:24:55.859 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 15:29:59.953 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置-修改数据开始用例通用校验和特有校验
+2025-04-10 15:29:59.954 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 15:29:59.954 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 15:29:59.954 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 15:29:59.955 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 15:29:59.955 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 15:30:00.260 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置-加一个用例开始用例通用校验和特有校验
+2025-04-10 15:30:00.260 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 15:30:00.260 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 15:30:00.260 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 15:30:00.260 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 15:30:00.260 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 15:30:00.480 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置-恢复数据开始用例通用校验和特有校验
+2025-04-10 15:30:00.481 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 15:30:00.481 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 15:30:00.481 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 15:30:00.482 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 15:30:00.482 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 17:45:32.167 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 获取当前Mcu配置-恢复数据开始用例通用校验和特有校验
+�
+2025-04-10 17:45:32.166 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 17:45:32.168 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-10 17:45:32.167 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-10 17:45:32.168 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 17:45:32.167 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 17:45:32.168 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 17:45:32.167 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 17:45:32.168 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 17:45:32.169 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 17:45:32.169 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-10 17:45:32.168 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-10 17:45:32.169 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-10 17:45:32.169 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:44 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-10 17:45:32.169 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:49 - 未设置返参校验级别，使用最高级别进行报文校验

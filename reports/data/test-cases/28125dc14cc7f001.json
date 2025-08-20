@@ -1,0 +1,165 @@
+{
+  "uid" : "28125dc14cc7f001",
+  "name" : "路径规划-矩形",
+  "fullName" : "test_case.test_path_plan.test_path_plan.Test_path_plan#test_path_plan",
+  "historyId" : "fd8666092e0c268f979ed778508070c8",
+  "time" : {
+    "start" : 1754026970827,
+    "stop" : 1754026978261,
+    "duration" : 7434
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "change_wifi",
+    "time" : {
+      "start" : 1754026842115,
+      "stop" : 1754026842115,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "校验返回message是否为success",
+      "time" : {
+        "start" : 1754026977254,
+        "stop" : 1754026977254,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "判断响应消息体和指定返参格式是否一致",
+      "time" : {
+        "start" : 1754026977254,
+        "stop" : 1754026977254,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "校验接口响应时间是否超过指定响应时间",
+      "time" : {
+        "start" : 1754026977254,
+        "stop" : 1754026977254,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "校验code是否是200",
+      "time" : {
+        "start" : 1754026977256,
+        "stop" : 1754026977256,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 4,
+    "hasContent" : true,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "epic",
+    "value" : "T810自动化"
+  }, {
+    "name" : "feature",
+    "value" : "规划路径"
+  }, {
+    "name" : "story",
+    "value" : "规划路径"
+  }, {
+    "name" : "tag",
+    "value" : "repeat(1)"
+  }, {
+    "name" : "tag",
+    "value" : "run(order=10)"
+  }, {
+    "name" : "tag",
+    "value" : "nav"
+  }, {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case.test_path_plan"
+  }, {
+    "name" : "suite",
+    "value" : "test_path_plan"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_path_plan"
+  }, {
+    "name" : "host",
+    "value" : "PC-20250113YFOD"
+  }, {
+    "name" : "thread",
+    "value" : "12248-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_path_plan.test_path_plan"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "caseinfo",
+    "value" : "{'title': '路径规划-矩形', 'sleep_time': 1, 'data': {'map_id': \"select id from map where name ='预置地图_pre';\", 'name': '路径名称', 'path_id': -1, 'plan_type': 'TYPE_GONG', 'path_type': 'DRAW_AREA', 'area': [-1.87068, 8.71403, 3.35385, 8.71403, 2.56409, -13.7636, -1.93143, -13.7636], 'visible': 1}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "nav", "smoke", "repeat(1)", "run(order=10)" ]
+  },
+  "source" : "28125dc14cc7f001.json",
+  "parameterValues" : [ "{'title': '路径规划-矩形', 'sleep_time': 1, 'data': {'map_id': \"select id from map where name ='预置地图_pre';\", 'name': '路径名称', 'path_id': -1, 'plan_type': 'TYPE_GONG', 'path_type': 'DRAW_AREA', 'area': [-1.87068, 8.71403, 3.35385, 8.71403, 2.56409, -13.7636, -1.93143, -13.7636], 'visible': 1}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+}

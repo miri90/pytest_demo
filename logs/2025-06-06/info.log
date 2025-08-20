@@ -1,0 +1,926 @@
+2025-06-06 13:29:44.731 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 保存地图开始用例通用校验和特有校验
+2025-06-06 13:29:44.732 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/save
+2025-06-06 13:29:44.732 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'building': '霞智科技C17', 'floor': '5F', 'map_name': 'auto_661329'}
+2025-06-06 13:29:44.732 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":false,"code":202,"message":"SLAM保存地图失败","data":null}
+2025-06-06 13:29:44.733 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:29:44.733 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:30:54.879 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 13:30:54.880 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 13:30:54.880 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 13:30:54.880 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:30:54.880 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:30:54.881 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:32:27.572 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 13:32:27.572 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 13:32:27.572 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 13:32:27.572 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:32:27.573 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:32:27.573 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:33:03.209 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 13:33:03.209 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 13:33:03.210 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 13:33:03.210 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:33:03.210 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:33:03.210 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:34:39.454 | ERROR    | util.json_util:read_json:46 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查list index out of range
+2025-06-06 13:34:39.657 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 13:34:39.657 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 13:34:39.657 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 13:34:39.657 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:34:39.658 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:34:39.658 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:34:50.093 | INFO     | test_case.test_map.test_map_create:test_map_create:38 - 创建地图开始用例通用校验和特有校验
+2025-06-06 13:34:50.093 | INFO     | test_case.test_map.test_map_create:test_map_create:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-06 13:34:50.093 | INFO     | test_case.test_map.test_map_create:test_map_create:40 - 请求入参为:{'command': 'START'}
+2025-06-06 13:34:50.093 | INFO     | test_case.test_map.test_map_create:test_map_create:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:34:50.093 | INFO     | test_case.test_map.test_map_create:test_map_create:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:34:50.093 | INFO     | test_case.test_map.test_map_create:test_map_create:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:35:10.263 | INFO     | test_case.test_map.test_map_delete:test_map_save:38 - 删除地图开始用例通用校验和特有校验
+2025-06-06 13:35:10.264 | INFO     | test_case.test_map.test_map_delete:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/delete
+2025-06-06 13:35:10.264 | INFO     | test_case.test_map.test_map_delete:test_map_save:40 - 请求入参为:{'id': "select id from map where name like 'auto%'"}
+2025-06-06 13:35:10.264 | INFO     | test_case.test_map.test_map_delete:test_map_save:41 - 返回消息体为：{"success":false,"code":101,"message":"接口参数无效","data":null}
+2025-06-06 13:35:10.264 | INFO     | test_case.test_map.test_map_delete:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:35:10.264 | INFO     | test_case.test_map.test_map_delete:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:35:17.078 | INFO     | test_case.test_map.test_map_save:test_map_save:38 - 保存地图开始用例通用校验和特有校验
+2025-06-06 13:35:17.079 | INFO     | test_case.test_map.test_map_save:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/save
+2025-06-06 13:35:17.079 | INFO     | test_case.test_map.test_map_save:test_map_save:40 - 请求入参为:{'building': '霞智科技C17', 'floor': '5F', 'map_name': 'auto_661334'}
+2025-06-06 13:35:17.079 | INFO     | test_case.test_map.test_map_save:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":{"map_id":59,"map_uuid":"1749188109676"}}
+2025-06-06 13:35:17.079 | INFO     | test_case.test_map.test_map_save:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:35:17.079 | INFO     | test_case.test_map.test_map_save:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:35:27.314 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 13:35:27.314 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 13:35:27.314 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 13:35:27.314 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:35:27.314 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:35:27.315 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:45:36.169 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 13:45:36.170 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 13:45:36.170 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 13:45:36.170 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":false,"code":823,"message":"在任务中，不能回桩","data":null}
+2025-06-06 13:45:36.171 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:45:36.171 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:55:42.937 | ERROR    | util.json_util:read_json:46 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查list index out of range
+2025-06-06 13:55:44.364 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 13:55:44.364 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 13:55:44.365 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 13:55:44.365 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:55:44.365 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:55:44.365 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:55:54.911 | INFO     | test_case.test_map.test_map_create:test_map_create:38 - 创建地图开始用例通用校验和特有校验
+2025-06-06 13:55:54.911 | INFO     | test_case.test_map.test_map_create:test_map_create:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-06 13:55:54.911 | INFO     | test_case.test_map.test_map_create:test_map_create:40 - 请求入参为:{'command': 'START'}
+2025-06-06 13:55:54.911 | INFO     | test_case.test_map.test_map_create:test_map_create:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:55:54.912 | INFO     | test_case.test_map.test_map_create:test_map_create:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:55:54.912 | INFO     | test_case.test_map.test_map_create:test_map_create:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:15.084 | INFO     | test_case.test_map.test_map_delete:test_map_save:38 - 删除地图开始用例通用校验和特有校验
+2025-06-06 13:56:15.085 | INFO     | test_case.test_map.test_map_delete:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/delete
+2025-06-06 13:56:15.085 | INFO     | test_case.test_map.test_map_delete:test_map_save:40 - 请求入参为:{'id': "select id from map where name like 'auto%'"}
+2025-06-06 13:56:15.085 | INFO     | test_case.test_map.test_map_delete:test_map_save:41 - 返回消息体为：{"success":false,"code":101,"message":"接口参数无效","data":null}
+2025-06-06 13:56:15.085 | INFO     | test_case.test_map.test_map_delete:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:15.086 | INFO     | test_case.test_map.test_map_delete:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:20.946 | INFO     | test_case.test_map.test_map_save:test_map_save:38 - 保存地图开始用例通用校验和特有校验
+2025-06-06 13:56:20.946 | INFO     | test_case.test_map.test_map_save:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/save
+2025-06-06 13:56:20.947 | INFO     | test_case.test_map.test_map_save:test_map_save:40 - 请求入参为:{'building': '霞智科技C17', 'floor': '5F', 'map_name': 'auto_661355'}
+2025-06-06 13:56:20.947 | INFO     | test_case.test_map.test_map_save:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":{"map_id":61,"map_uuid":"1749189374356"}}
+2025-06-06 13:56:20.947 | INFO     | test_case.test_map.test_map_save:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:20.947 | INFO     | test_case.test_map.test_map_save:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:31.078 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 13:56:31.078 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 13:56:31.078 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 13:56:31.079 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-06 13:56:31.079 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:31.079 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:31.210 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改满电数值为100%，有效值50-100开始用例通用校验和特有校验
+2025-06-06 13:56:31.210 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 13:56:31.210 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_full_percent': 100}, 'driver_setting': {}}
+2025-06-06 13:56:31.210 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:56:31.210 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:31.211 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:32.339 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改再次充电数值为90%开始用例通用校验和特有校验
+2025-06-06 13:56:32.339 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 13:56:32.340 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_drop_recharge_threshold': 90}, 'driver_setting': {}}
+2025-06-06 13:56:32.340 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:56:32.340 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:32.341 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:33.473 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改补给再次开始任务电量为50%，有效值50-100开始用例通用校验和特有校验
+2025-06-06 13:56:33.473 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 13:56:33.475 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_resume_task_soc': 50}, 'driver_setting': {}}
+2025-06-06 13:56:33.475 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:56:33.475 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:33.475 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:34.608 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水整体加水超时时间为10分钟，最小15？开始用例通用校验和特有校验
+2025-06-06 13:56:34.608 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 13:56:34.608 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_over_times_min': 15}, 'driver_setting': {}}
+2025-06-06 13:56:34.609 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:56:34.609 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:34.609 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:35.725 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水液位无变化超时时间为2分钟，有效值1-10开始用例通用校验和特有校验
+2025-06-06 13:56:35.726 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 13:56:35.726 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_check_clean_water_level_times_min': 2}, 'driver_setting': {}}
+2025-06-06 13:56:35.726 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:56:35.726 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:35.727 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:36.846 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-06 13:56:36.846 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 13:56:36.846 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_clean_height': 10}, 'driver_setting': {}}
+2025-06-06 13:56:36.847 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:56:36.847 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:36.847 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:38.039 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改污水告警量为70%，防止排污溢出开始用例通用校验和特有校验
+2025-06-06 13:56:38.039 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 13:56:38.039 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_sewage_height': 70}, 'driver_setting': {}}
+2025-06-06 13:56:38.040 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:56:38.040 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:38.040 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:39.267 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改任务电量告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-06 13:56:39.268 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 13:56:39.268 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_soc': 10}, 'driver_setting': {}}
+2025-06-06 13:56:39.269 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 13:56:39.269 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:39.269 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:40.387 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 13:56:40.387 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 13:56:40.388 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 135, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 1}
+2025-06-06 13:56:40.388 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 13:56:40.388 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-06 13:56:40.388 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:40.388 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:40.583 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 13:56:40.583 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 13:56:40.583 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 13:56:40.583 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 13:56:40.583 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 13:56:40.583 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:40.583 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:40.806 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 13:56:40.806 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 13:56:40.807 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 13:56:40.807 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 13:56:40.807 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":506,"message":"机器人存在故障未消除, 开始任务失败","data":null}
+2025-06-06 13:56:40.807 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:40.807 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 13:56:40.971 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 13:56:40.971 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 13:56:40.971 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 13:56:40.972 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 13:56:40.972 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 13:56:40.972 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 13:56:40.972 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:02:58.790 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查list index out of range
+2025-06-06 14:02:58.984 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 14:02:58.984 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 14:02:58.984 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 14:02:58.984 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:02:58.984 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:02:58.984 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:03:09.407 | INFO     | test_case.test_map.test_map_create:test_map_create:38 - 创建地图开始用例通用校验和特有校验
+2025-06-06 14:03:09.407 | INFO     | test_case.test_map.test_map_create:test_map_create:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-06 14:03:09.408 | INFO     | test_case.test_map.test_map_create:test_map_create:40 - 请求入参为:{'command': 'START'}
+2025-06-06 14:03:09.408 | INFO     | test_case.test_map.test_map_create:test_map_create:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:03:09.408 | INFO     | test_case.test_map.test_map_create:test_map_create:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:03:09.408 | INFO     | test_case.test_map.test_map_create:test_map_create:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:03:29.537 | INFO     | test_case.test_map.test_map_delete:test_map_save:38 - 删除地图开始用例通用校验和特有校验
+2025-06-06 14:03:29.538 | INFO     | test_case.test_map.test_map_delete:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/delete
+2025-06-06 14:03:29.538 | INFO     | test_case.test_map.test_map_delete:test_map_save:40 - 请求入参为:{'id': "select id from map where name like 'auto%'"}
+2025-06-06 14:03:29.538 | INFO     | test_case.test_map.test_map_delete:test_map_save:41 - 返回消息体为：{"success":false,"code":101,"message":"接口参数无效","data":null}
+2025-06-06 14:03:29.538 | INFO     | test_case.test_map.test_map_delete:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:03:29.538 | INFO     | test_case.test_map.test_map_delete:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:03:35.334 | INFO     | test_case.test_map.test_map_save:test_map_save:38 - 保存地图开始用例通用校验和特有校验
+2025-06-06 14:03:35.334 | INFO     | test_case.test_map.test_map_save:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/save
+2025-06-06 14:03:35.334 | INFO     | test_case.test_map.test_map_save:test_map_save:40 - 请求入参为:{'building': '霞智科技C17', 'floor': '5F', 'map_name': 'auto_66142'}
+2025-06-06 14:03:35.334 | INFO     | test_case.test_map.test_map_save:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":{"map_id":62,"map_uuid":"1749189808839"}}
+2025-06-06 14:03:35.335 | INFO     | test_case.test_map.test_map_save:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:03:35.335 | INFO     | test_case.test_map.test_map_save:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:03:45.456 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 14:03:45.456 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 14:03:45.457 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 14:03:45.457 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:03:45.457 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:03:45.457 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:45.581 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改满电数值为100%，有效值50-100开始用例通用校验和特有校验
+2025-06-06 14:05:45.581 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:05:45.582 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_full_percent': 100}, 'driver_setting': {}}
+2025-06-06 14:05:45.582 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:05:45.582 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:45.582 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:46.699 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改再次充电数值为90%开始用例通用校验和特有校验
+2025-06-06 14:05:46.699 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:05:46.700 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_drop_recharge_threshold': 90}, 'driver_setting': {}}
+2025-06-06 14:05:46.700 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:05:46.700 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:46.700 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:47.819 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改补给再次开始任务电量为50%，有效值50-100开始用例通用校验和特有校验
+2025-06-06 14:05:47.819 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:05:47.820 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_resume_task_soc': 50}, 'driver_setting': {}}
+2025-06-06 14:05:47.820 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:05:47.820 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:47.820 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:48.945 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水整体加水超时时间为10分钟，最小15？开始用例通用校验和特有校验
+2025-06-06 14:05:48.945 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:05:48.945 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_over_times_min': 15}, 'driver_setting': {}}
+2025-06-06 14:05:48.945 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:05:48.946 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:48.946 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:50.072 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水液位无变化超时时间为2分钟，有效值1-10开始用例通用校验和特有校验
+2025-06-06 14:05:50.072 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:05:50.072 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_check_clean_water_level_times_min': 2}, 'driver_setting': {}}
+2025-06-06 14:05:50.073 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:05:50.073 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:50.073 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:52.255 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 14:05:52.255 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 14:05:52.255 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-06 14:05:52.256 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 14:05:52.256 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:05:52.257 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:52.257 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:52.256 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:05:52.256 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_clean_height': 10}, 'driver_setting': {}}
+2025-06-06 14:05:52.256 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:05:52.256 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:52.257 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:53.373 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改污水告警量为70%，防止排污溢出开始用例通用校验和特有校验
+2025-06-06 14:05:53.373 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:05:53.373 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_sewage_height': 70}, 'driver_setting': {}}
+2025-06-06 14:05:53.373 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:05:53.373 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:53.374 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:54.503 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改任务电量告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-06 14:05:54.503 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:05:54.503 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_soc': 10}, 'driver_setting': {}}
+2025-06-06 14:05:54.503 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:05:54.504 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:54.504 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:55.631 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 14:05:55.631 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:05:55.632 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 135, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 1}
+2025-06-06 14:05:55.632 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:05:55.632 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-06 14:05:55.633 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:55.633 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:55.761 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 14:05:55.761 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:05:55.761 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 14:05:55.762 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:05:55.762 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 14:05:55.763 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:55.763 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:55.907 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 14:05:55.907 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:05:55.907 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 14:05:55.908 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:05:55.908 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":506,"message":"机器人存在故障未消除, 开始任务失败","data":null}
+2025-06-06 14:05:55.908 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:55.908 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:05:56.030 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 14:05:56.030 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:05:56.030 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 14:05:56.030 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:05:56.030 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 14:05:56.031 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:05:56.031 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:06:04.508 | INFO     | test_case.test_map.test_map_delete:test_map_save:38 - 删除地图开始用例通用校验和特有校验
+2025-06-06 14:06:04.509 | INFO     | test_case.test_map.test_map_delete:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/delete
+2025-06-06 14:06:04.509 | INFO     | test_case.test_map.test_map_delete:test_map_save:40 - 请求入参为:{'id': 62}
+2025-06-06 14:06:04.510 | INFO     | test_case.test_map.test_map_delete:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:06:04.510 | INFO     | test_case.test_map.test_map_delete:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:06:04.510 | INFO     | test_case.test_map.test_map_delete:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:06:23.776 | INFO     | test_case.test_map.test_map_create:test_map_create:38 - 创建地图开始用例通用校验和特有校验
+2025-06-06 14:06:23.777 | INFO     | test_case.test_map.test_map_create:test_map_create:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-06 14:06:23.777 | INFO     | test_case.test_map.test_map_create:test_map_create:40 - 请求入参为:{'command': 'START'}
+2025-06-06 14:06:23.778 | INFO     | test_case.test_map.test_map_create:test_map_create:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:06:23.778 | INFO     | test_case.test_map.test_map_create:test_map_create:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:06:23.779 | INFO     | test_case.test_map.test_map_create:test_map_create:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:06:57.392 | INFO     | test_case.test_map.test_map_save:test_map_save:38 - 保存地图开始用例通用校验和特有校验
+2025-06-06 14:06:57.392 | INFO     | test_case.test_map.test_map_save:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/save
+2025-06-06 14:06:57.392 | INFO     | test_case.test_map.test_map_save:test_map_save:40 - 请求入参为:{'building': '霞智科技C17', 'floor': '5F', 'map_name': 'auto_66146'}
+2025-06-06 14:06:57.393 | INFO     | test_case.test_map.test_map_save:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":{"map_id":63,"map_uuid":"1749190010003"}}
+2025-06-06 14:06:57.393 | INFO     | test_case.test_map.test_map_save:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:06:57.393 | INFO     | test_case.test_map.test_map_save:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:07:32.465 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 14:07:32.465 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 14:07:32.466 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 14:07:32.466 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:07:32.466 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:07:32.466 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:07:50.717 | INFO     | test_case.test_map.test_map_delete:test_map_save:38 - 删除地图开始用例通用校验和特有校验
+2025-06-06 14:07:50.717 | INFO     | test_case.test_map.test_map_delete:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/delete
+2025-06-06 14:07:50.718 | INFO     | test_case.test_map.test_map_delete:test_map_save:40 - 请求入参为:{'id': 63}
+2025-06-06 14:07:50.718 | INFO     | test_case.test_map.test_map_delete:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:07:50.718 | INFO     | test_case.test_map.test_map_delete:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:07:50.719 | INFO     | test_case.test_map.test_map_delete:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:08:21.267 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查list index out of range
+2025-06-06 14:08:21.512 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 14:08:21.512 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 14:08:21.513 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 14:08:21.513 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:08:21.513 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:08:21.513 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:08:31.981 | INFO     | test_case.test_map.test_map_create:test_map_create:38 - 创建地图开始用例通用校验和特有校验
+2025-06-06 14:08:31.981 | INFO     | test_case.test_map.test_map_create:test_map_create:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-06 14:08:31.982 | INFO     | test_case.test_map.test_map_create:test_map_create:40 - 请求入参为:{'command': 'START'}
+2025-06-06 14:08:31.982 | INFO     | test_case.test_map.test_map_create:test_map_create:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:08:31.982 | INFO     | test_case.test_map.test_map_create:test_map_create:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:08:31.983 | INFO     | test_case.test_map.test_map_create:test_map_create:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:08:52.142 | INFO     | test_case.test_map.test_map_delete:test_map_save:38 - 删除地图开始用例通用校验和特有校验
+2025-06-06 14:08:52.143 | INFO     | test_case.test_map.test_map_delete:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/delete
+2025-06-06 14:08:52.143 | INFO     | test_case.test_map.test_map_delete:test_map_save:40 - 请求入参为:{'id': "select id from map where name like 'auto%'"}
+2025-06-06 14:08:52.143 | INFO     | test_case.test_map.test_map_delete:test_map_save:41 - 返回消息体为：{"success":false,"code":101,"message":"接口参数无效","data":null}
+2025-06-06 14:08:52.143 | INFO     | test_case.test_map.test_map_delete:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:08:52.143 | INFO     | test_case.test_map.test_map_delete:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:08:58.795 | INFO     | test_case.test_map.test_map_save:test_map_save:38 - 保存地图开始用例通用校验和特有校验
+2025-06-06 14:08:58.795 | INFO     | test_case.test_map.test_map_save:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/save
+2025-06-06 14:08:58.795 | INFO     | test_case.test_map.test_map_save:test_map_save:40 - 请求入参为:{'building': '霞智科技C17', 'floor': '5F', 'map_name': 'auto_66148'}
+2025-06-06 14:08:58.795 | INFO     | test_case.test_map.test_map_save:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":{"map_id":64,"map_uuid":"1749190131490"}}
+2025-06-06 14:08:58.796 | INFO     | test_case.test_map.test_map_save:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:08:58.796 | INFO     | test_case.test_map.test_map_save:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:09:08.963 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 14:09:08.965 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 14:09:08.965 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 14:09:08.965 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:09:08.965 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:09:08.965 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:11:56.990 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 14:11:56.990 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 14:11:56.990 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 14:11:56.990 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:11:56.991 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:11:56.991 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:12:07.414 | INFO     | test_case.test_map.test_map_create:test_map_create:38 - 创建地图开始用例通用校验和特有校验
+2025-06-06 14:12:07.414 | INFO     | test_case.test_map.test_map_create:test_map_create:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-06 14:12:07.415 | INFO     | test_case.test_map.test_map_create:test_map_create:40 - 请求入参为:{'command': 'START'}
+2025-06-06 14:12:07.415 | INFO     | test_case.test_map.test_map_create:test_map_create:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:12:07.415 | INFO     | test_case.test_map.test_map_create:test_map_create:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:12:07.415 | INFO     | test_case.test_map.test_map_create:test_map_create:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:12:28.047 | INFO     | test_case.test_map.test_map_delete:test_map_save:38 - 删除地图开始用例通用校验和特有校验
+2025-06-06 14:12:28.047 | INFO     | test_case.test_map.test_map_delete:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/delete
+2025-06-06 14:12:28.047 | INFO     | test_case.test_map.test_map_delete:test_map_save:40 - 请求入参为:{'id': 64}
+2025-06-06 14:12:28.047 | INFO     | test_case.test_map.test_map_delete:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:12:28.048 | INFO     | test_case.test_map.test_map_delete:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:12:28.048 | INFO     | test_case.test_map.test_map_delete:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:12:44.284 | INFO     | test_case.test_map.test_map_save:test_map_save:38 - 保存地图开始用例通用校验和特有校验
+2025-06-06 14:12:44.284 | INFO     | test_case.test_map.test_map_save:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/save
+2025-06-06 14:12:44.284 | INFO     | test_case.test_map.test_map_save:test_map_save:40 - 请求入参为:{'building': '霞智科技C17', 'floor': '5F', 'map_name': 'auto_661411'}
+2025-06-06 14:12:44.285 | INFO     | test_case.test_map.test_map_save:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":{"map_id":65,"map_uuid":"1749190357099"}}
+2025-06-06 14:12:44.285 | INFO     | test_case.test_map.test_map_save:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:12:44.285 | INFO     | test_case.test_map.test_map_save:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:12:54.422 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 14:12:54.422 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 14:12:54.422 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 14:12:54.422 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:12:54.422 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:12:54.422 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:14:02.464 | INFO     | test_case.test_map.test_map_create:test_map_create:38 - 创建地图开始用例通用校验和特有校验
+2025-06-06 14:14:02.464 | INFO     | test_case.test_map.test_map_create:test_map_create:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-06 14:14:02.465 | INFO     | test_case.test_map.test_map_create:test_map_create:40 - 请求入参为:{'command': 'START'}
+2025-06-06 14:14:02.465 | INFO     | test_case.test_map.test_map_create:test_map_create:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:14:02.465 | INFO     | test_case.test_map.test_map_create:test_map_create:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:14:02.465 | INFO     | test_case.test_map.test_map_create:test_map_create:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:14:28.965 | INFO     | test_case.test_map.test_map_save:test_map_save:38 - 保存地图开始用例通用校验和特有校验
+2025-06-06 14:14:28.965 | INFO     | test_case.test_map.test_map_save:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/save
+2025-06-06 14:14:28.965 | INFO     | test_case.test_map.test_map_save:test_map_save:40 - 请求入参为:{'building': '霞智科技C17', 'floor': '5F', 'map_name': 'auto_661414'}
+2025-06-06 14:14:28.967 | INFO     | test_case.test_map.test_map_save:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":{"map_id":66,"map_uuid":"1749190461534"}}
+2025-06-06 14:14:28.967 | INFO     | test_case.test_map.test_map_save:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:14:28.967 | INFO     | test_case.test_map.test_map_save:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:14:40.399 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 14:14:40.400 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 14:14:40.400 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 14:14:40.400 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:14:40.401 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:14:40.401 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:14:51.050 | INFO     | test_case.test_map.test_map_delete:test_map_save:38 - 删除地图开始用例通用校验和特有校验
+2025-06-06 14:14:51.050 | INFO     | test_case.test_map.test_map_delete:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/delete
+2025-06-06 14:14:51.050 | INFO     | test_case.test_map.test_map_delete:test_map_save:40 - 请求入参为:{'id': 65}
+2025-06-06 14:14:51.050 | INFO     | test_case.test_map.test_map_delete:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:14:51.050 | INFO     | test_case.test_map.test_map_delete:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:14:51.051 | INFO     | test_case.test_map.test_map_delete:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:01.205 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 14:15:01.205 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 14:15:01.206 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 14:15:01.206 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":false,"code":817,"message":"机器人有高等级错误发生，无法回桩，请消除错误后重试","data":null}
+2025-06-06 14:15:01.206 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:01.206 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:01.537 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改满电数值为100%，有效值50-100开始用例通用校验和特有校验
+2025-06-06 14:15:01.537 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:15:01.537 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_full_percent': 100}, 'driver_setting': {}}
+2025-06-06 14:15:01.537 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:15:01.537 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:01.538 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:02.661 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改再次充电数值为90%开始用例通用校验和特有校验
+2025-06-06 14:15:02.662 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:15:02.662 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_drop_recharge_threshold': 90}, 'driver_setting': {}}
+2025-06-06 14:15:02.662 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:15:02.662 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:02.662 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:03.789 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改补给再次开始任务电量为50%，有效值50-100开始用例通用校验和特有校验
+2025-06-06 14:15:03.789 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:15:03.789 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_resume_task_soc': 50}, 'driver_setting': {}}
+2025-06-06 14:15:03.790 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:15:03.790 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:03.790 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:04.914 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水整体加水超时时间为10分钟，最小15？开始用例通用校验和特有校验
+2025-06-06 14:15:04.914 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:15:04.914 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_over_times_min': 15}, 'driver_setting': {}}
+2025-06-06 14:15:04.914 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:15:04.914 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:04.915 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:06.044 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水液位无变化超时时间为2分钟，有效值1-10开始用例通用校验和特有校验
+2025-06-06 14:15:06.044 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:15:06.044 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_check_clean_water_level_times_min': 2}, 'driver_setting': {}}
+2025-06-06 14:15:06.044 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:15:06.045 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:06.045 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:07.159 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-06 14:15:07.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:15:07.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_clean_height': 10}, 'driver_setting': {}}
+2025-06-06 14:15:07.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:15:07.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:07.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:08.388 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改污水告警量为70%，防止排污溢出开始用例通用校验和特有校验
+2025-06-06 14:15:08.388 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:15:08.389 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_sewage_height': 70}, 'driver_setting': {}}
+2025-06-06 14:15:08.389 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:15:08.389 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:08.389 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:09.512 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改任务电量告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-06 14:15:09.513 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 14:15:09.513 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_soc': 10}, 'driver_setting': {}}
+2025-06-06 14:15:09.513 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:15:09.513 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:09.513 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:10.643 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 14:15:10.643 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:15:10.643 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 135, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 1}
+2025-06-06 14:15:10.643 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:15:10.643 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-06 14:15:10.643 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:10.644 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:10.775 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 14:15:10.776 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:15:10.776 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 14:15:10.776 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:15:10.776 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 14:15:10.777 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:10.777 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:10.923 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 14:15:10.923 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:15:10.924 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 14:15:10.924 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:15:10.925 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":506,"message":"机器人存在故障未消除, 开始任务失败","data":null}
+2025-06-06 14:15:10.925 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:10.925 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:11.054 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 14:15:11.055 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:15:11.055 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 14:15:11.055 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:15:11.055 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 14:15:11.055 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:11.056 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:15:56.576 | INFO     | test_case.test_map.test_map_create:test_map_create:38 - 创建地图开始用例通用校验和特有校验
+2025-06-06 14:15:56.576 | INFO     | test_case.test_map.test_map_create:test_map_create:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-06 14:15:56.576 | INFO     | test_case.test_map.test_map_create:test_map_create:40 - 请求入参为:{'command': 'START'}
+2025-06-06 14:15:56.577 | INFO     | test_case.test_map.test_map_create:test_map_create:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:15:56.578 | INFO     | test_case.test_map.test_map_create:test_map_create:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:15:56.578 | INFO     | test_case.test_map.test_map_create:test_map_create:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:16:22.932 | INFO     | test_case.test_map.test_map_save:test_map_save:38 - 保存地图开始用例通用校验和特有校验
+2025-06-06 14:16:22.932 | INFO     | test_case.test_map.test_map_save:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/save
+2025-06-06 14:16:22.932 | INFO     | test_case.test_map.test_map_save:test_map_save:40 - 请求入参为:{'building': '霞智科技C17', 'floor': '5F', 'map_name': 'auto_661415'}
+2025-06-06 14:16:22.932 | INFO     | test_case.test_map.test_map_save:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":{"map_id":67,"map_uuid":"1749190575625"}}
+2025-06-06 14:16:22.932 | INFO     | test_case.test_map.test_map_save:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:16:22.932 | INFO     | test_case.test_map.test_map_save:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:16:34.371 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 14:16:34.371 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 14:16:34.371 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 14:16:34.371 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:16:34.371 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:16:34.371 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:16:45.087 | INFO     | test_case.test_map.test_map_delete:test_map_save:38 - 删除地图开始用例通用校验和特有校验
+2025-06-06 14:16:45.087 | INFO     | test_case.test_map.test_map_delete:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/delete
+2025-06-06 14:16:45.087 | INFO     | test_case.test_map.test_map_delete:test_map_save:40 - 请求入参为:{'id': 66}
+2025-06-06 14:16:45.087 | INFO     | test_case.test_map.test_map_delete:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:16:45.087 | INFO     | test_case.test_map.test_map_delete:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:16:45.087 | INFO     | test_case.test_map.test_map_delete:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:16:55.222 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 14:16:55.222 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:16:55.222 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 135, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 1}
+2025-06-06 14:16:55.222 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:16:55.222 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-06 14:16:55.222 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:16:55.222 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:16:55.636 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 14:16:55.636 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:16:55.637 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 14:16:55.637 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:16:55.637 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 14:16:55.637 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:16:55.637 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:16:55.778 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 14:16:55.779 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:16:55.779 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 14:16:55.779 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:16:55.779 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":504,"message":"任务恢复失败","data":null}
+2025-06-06 14:16:55.779 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:16:55.779 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:16:55.903 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 14:16:55.904 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 14:16:55.904 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 14:16:55.904 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 14:16:55.904 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 14:16:55.904 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:16:55.904 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 14:16:56.030 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 14:16:56.031 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 14:16:56.031 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 14:16:56.031 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 14:16:56.031 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 14:16:56.031 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:22:39.044 | INFO     | test_case.test_map.test_map_create:test_map_create:38 - 创建地图开始用例通用校验和特有校验
+2025-06-06 15:22:39.044 | INFO     | test_case.test_map.test_map_create:test_map_create:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-06 15:22:39.046 | INFO     | test_case.test_map.test_map_create:test_map_create:40 - 请求入参为:{'command': 'START'}
+2025-06-06 15:22:39.046 | INFO     | test_case.test_map.test_map_create:test_map_create:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:22:39.046 | INFO     | test_case.test_map.test_map_create:test_map_create:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:22:39.046 | INFO     | test_case.test_map.test_map_create:test_map_create:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:04.586 | INFO     | test_case.test_map.test_map_save:test_map_save:38 - 保存地图开始用例通用校验和特有校验
+2025-06-06 15:23:04.586 | INFO     | test_case.test_map.test_map_save:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/save
+2025-06-06 15:23:04.587 | INFO     | test_case.test_map.test_map_save:test_map_save:40 - 请求入参为:{'building': '霞智科技C17', 'floor': '5F', 'map_name': 'auto_661522'}
+2025-06-06 15:23:04.587 | INFO     | test_case.test_map.test_map_save:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":{"map_id":68,"map_uuid":"1749194578185"}}
+2025-06-06 15:23:04.587 | INFO     | test_case.test_map.test_map_save:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:04.587 | INFO     | test_case.test_map.test_map_save:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:15.818 | INFO     | test_case.test_map.test_map_change:test_map_save:38 - 切换地图开始用例通用校验和特有校验
+2025-06-06 15:23:15.818 | INFO     | test_case.test_map.test_map_change:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/change
+2025-06-06 15:23:15.819 | INFO     | test_case.test_map.test_map_change:test_map_save:40 - 请求入参为:{'id': 51}
+2025-06-06 15:23:15.819 | INFO     | test_case.test_map.test_map_change:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:23:15.820 | INFO     | test_case.test_map.test_map_change:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:15.820 | INFO     | test_case.test_map.test_map_change:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:26.960 | INFO     | test_case.test_map.test_map_delete:test_map_save:38 - 删除地图开始用例通用校验和特有校验
+2025-06-06 15:23:26.960 | INFO     | test_case.test_map.test_map_delete:test_map_save:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/delete
+2025-06-06 15:23:26.960 | INFO     | test_case.test_map.test_map_delete:test_map_save:40 - 请求入参为:{'id': 67}
+2025-06-06 15:23:26.960 | INFO     | test_case.test_map.test_map_delete:test_map_save:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:23:26.961 | INFO     | test_case.test_map.test_map_delete:test_map_save:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:26.961 | INFO     | test_case.test_map.test_map_delete:test_map_save:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:37.117 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 15:23:37.117 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:23:37.117 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 135, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 1}
+2025-06-06 15:23:37.118 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:23:37.118 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-06 15:23:37.118 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:37.118 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:37.522 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 15:23:37.522 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:23:37.522 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 15:23:37.522 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:23:37.522 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 15:23:37.523 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:37.523 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:37.654 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 15:23:37.655 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:23:37.655 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 15:23:37.655 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:23:37.655 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":506,"message":"机器人存在故障未消除, 开始任务失败","data":null}
+2025-06-06 15:23:37.656 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:37.656 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:37.821 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 15:23:37.821 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:23:37.821 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 78, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 1}
+2025-06-06 15:23:37.822 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:23:37.822 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 15:23:37.823 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:37.823 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:37.950 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 15:23:37.951 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 15:23:37.951 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 15:23:37.951 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":false,"code":817,"message":"机器人有高等级错误发生，无法回桩，请消除错误后重试","data":null}
+2025-06-06 15:23:37.951 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:37.952 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:38.122 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改满电数值为100%，有效值50-100开始用例通用校验和特有校验
+2025-06-06 15:23:38.123 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 15:23:38.123 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_full_percent': 100}, 'driver_setting': {}}
+2025-06-06 15:23:38.123 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:23:38.123 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:38.123 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:39.256 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改再次充电数值为90%开始用例通用校验和特有校验
+2025-06-06 15:23:39.256 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 15:23:39.256 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_drop_recharge_threshold': 90}, 'driver_setting': {}}
+2025-06-06 15:23:39.256 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:23:39.256 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:39.257 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:40.427 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改补给再次开始任务电量为50%，有效值50-100开始用例通用校验和特有校验
+2025-06-06 15:23:40.427 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 15:23:40.427 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_resume_task_soc': 50}, 'driver_setting': {}}
+2025-06-06 15:23:40.428 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:23:40.428 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:40.428 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:41.554 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水整体加水超时时间为10分钟，最小15？开始用例通用校验和特有校验
+2025-06-06 15:23:41.555 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 15:23:41.555 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_over_times_min': 15}, 'driver_setting': {}}
+2025-06-06 15:23:41.555 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:23:41.555 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:41.555 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:42.690 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水液位无变化超时时间为2分钟，有效值1-10开始用例通用校验和特有校验
+2025-06-06 15:23:42.690 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 15:23:42.690 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_check_clean_water_level_times_min': 2}, 'driver_setting': {}}
+2025-06-06 15:23:42.691 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:23:42.691 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:42.691 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:43.814 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-06 15:23:43.814 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 15:23:43.814 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_clean_height': 10}, 'driver_setting': {}}
+2025-06-06 15:23:43.815 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:23:43.815 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:43.815 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:44.946 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改污水告警量为70%，防止排污溢出开始用例通用校验和特有校验
+2025-06-06 15:23:44.946 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 15:23:44.946 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_sewage_height': 70}, 'driver_setting': {}}
+2025-06-06 15:23:44.947 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:23:44.947 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:44.947 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:23:46.070 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改任务电量告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-06 15:23:46.070 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-06 15:23:46.070 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_soc': 10}, 'driver_setting': {}}
+2025-06-06 15:23:46.070 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:23:46.070 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:23:46.071 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:30:53.937 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 15:30:53.938 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:30:53.938 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 135, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 139}
+2025-06-06 15:30:53.939 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:30:53.939 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-06 15:30:53.939 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:30:53.939 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:30:54.351 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 15:30:54.351 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:30:54.351 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 'auto_661530', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:30:54.352 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:30:54.352 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 15:30:54.352 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:30:54.352 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:30:54.486 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 15:30:54.486 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:30:54.487 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 'auto_661530', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:30:54.487 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:30:54.488 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":506,"message":"机器人存在故障未消除, 开始任务失败","data":null}
+2025-06-06 15:30:54.488 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:30:54.488 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:30:54.655 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 15:30:54.655 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:30:54.655 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 'auto_661530', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:30:54.656 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:30:54.656 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 15:30:54.656 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:30:54.656 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:32:09.165 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 15:32:09.166 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:32:09.166 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 'auto_661532', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 139}
+2025-06-06 15:32:09.166 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:32:09.166 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-06 15:32:09.167 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:32:09.167 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:32:09.516 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 15:32:09.516 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:32:09.516 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 'auto_661532', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:32:09.517 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:32:09.517 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 15:32:09.517 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:32:09.518 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:32:09.665 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 15:32:09.665 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:32:09.665 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 'auto_661532', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:32:09.665 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:32:09.666 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":506,"message":"机器人存在故障未消除, 开始任务失败","data":null}
+2025-06-06 15:32:09.666 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:32:09.666 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:32:09.816 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 15:32:09.816 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:32:09.816 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 'auto_661532', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:32:09.817 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:32:09.817 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 15:32:09.817 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:32:09.817 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:33:32.496 | INFO     | __main__:<module>:54 - 791927
+2025-06-06 15:33:32.497 | INFO     | __main__:<module>:55 - O8I05VR
+2025-06-06 15:33:32.497 | INFO     | __main__:<module>:56 - auto_661533
+2025-06-06 15:33:32.497 | INFO     | __main__:<module>:57 - 661533
+2025-06-06 15:33:32.499 | INFO     | __main__:<module>:58 - 2025-05-29 08:05:00
+2025-06-06 15:33:32.499 | INFO     | __main__:<module>:65 - 2025-06-06 15:33:32
+2025-06-06 15:37:46.881 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 15:37:46.881 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:37:46.882 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': '661537', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:37:46.882 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:37:46.882 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 15:37:46.882 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:37:46.883 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:37:47.181 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 15:37:47.182 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:37:47.182 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': '661537', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:37:47.183 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:37:47.183 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":504,"message":"任务恢复失败","data":null}
+2025-06-06 15:37:47.183 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:37:47.184 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:37:47.416 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 15:37:47.416 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:37:47.416 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': '661537', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:37:47.417 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:37:47.417 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 15:37:47.418 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:37:47.418 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:37:54.176 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 15:37:54.176 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:37:54.176 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 'auto_661537', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 139}
+2025-06-06 15:37:54.177 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:37:54.177 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-06 15:37:54.177 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:37:54.177 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:37:54.562 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 15:37:54.563 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:37:54.563 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': '661537', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:37:54.563 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:37:54.563 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 15:37:54.564 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:37:54.564 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:37:54.734 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 15:37:54.734 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:37:54.735 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': '661537', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:37:54.735 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:37:54.735 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":504,"message":"任务恢复失败","data":null}
+2025-06-06 15:37:54.736 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:37:54.736 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:37:54.864 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 15:37:54.865 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:37:54.865 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': '661537', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:37:54.865 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:37:54.865 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 15:37:54.865 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:37:54.865 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:38:55.144 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 15:38:55.145 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:38:55.145 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': '661538', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 139}
+2025-06-06 15:38:55.145 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:38:55.146 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-06 15:38:55.146 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:38:55.146 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:38:55.500 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 15:38:55.501 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:38:55.501 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': '661538', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:38:55.501 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:38:55.502 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 15:38:55.502 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:38:55.502 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:38:55.657 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 15:38:55.657 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:38:55.658 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': '661538', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:38:55.658 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:38:55.658 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":504,"message":"任务恢复失败","data":null}
+2025-06-06 15:38:55.659 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:38:55.659 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:38:55.790 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 15:38:55.791 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:38:55.791 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': '661538', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 139}
+2025-06-06 15:38:55.791 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:38:55.792 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 15:38:55.792 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:38:55.792 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:41:38.267 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 15:41:38.268 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:41:38.268 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 139, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-06 15:41:38.268 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:41:38.268 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:41:38.269 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:41:38.269 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:41:38.624 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 15:41:38.624 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:41:38.625 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 15:41:38.625 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:41:38.625 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:41:38.625 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:41:38.626 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:42:08.783 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 15:42:08.783 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:42:08.784 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 15:42:08.784 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:42:08.784 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":504,"message":"任务恢复失败","data":null}
+2025-06-06 15:42:08.784 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:42:08.784 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:42:08.915 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 15:42:08.916 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:42:08.916 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 15:42:08.916 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:42:08.916 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:42:08.917 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:42:08.917 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:44:37.115 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 15:44:37.116 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:44:37.116 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 139, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-06 15:44:37.116 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:44:37.117 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:44:37.117 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:44:37.117 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:46:37.242 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 15:46:37.242 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:46:37.242 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 15:46:37.243 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:46:37.243 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 15:46:37.243 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:46:37.243 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 15:46:37.585 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 15:46:37.585 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 15:46:37.586 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 15:46:37.586 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 15:46:37.586 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 15:46:37.587 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 15:46:37.587 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 16:50:48.864 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 16:50:48.865 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 16:50:48.865 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 16:50:48.866 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 16:50:48.866 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":503,"message":"任务暂停失败","data":null}
+2025-06-06 16:50:48.866 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 16:50:48.867 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 16:50:49.057 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 16:50:49.057 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 16:50:49.058 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 16:50:49.058 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 16:50:49.059 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":504,"message":"任务恢复失败","data":null}
+2025-06-06 16:50:49.059 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 16:50:49.059 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 16:50:49.393 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 16:50:49.393 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 16:50:49.394 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 16:50:49.394 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 16:50:49.394 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-06 16:50:49.395 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 16:50:49.395 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 16:50:56.383 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 16:50:56.384 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 16:50:56.384 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 139, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-06 16:50:56.384 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 16:50:56.385 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 16:50:56.385 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 16:50:56.385 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 16:56:15.779 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 16:56:15.779 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 16:56:15.779 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 139, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-06 16:56:15.780 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 16:56:15.780 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 16:56:15.780 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 16:56:15.780 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 16:58:15.944 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 16:58:15.944 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 16:58:15.944 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 16:58:15.944 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 16:58:15.945 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 16:58:15.945 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 16:58:15.945 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 16:58:46.084 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 16:58:46.085 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 16:58:46.085 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 16:58:46.085 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 16:58:46.085 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 16:58:46.085 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 16:58:46.086 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 17:00:46.221 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 17:00:46.221 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 17:00:46.221 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 17:00:46.222 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 17:00:46.222 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 17:00:46.222 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 17:00:46.222 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 17:01:08.990 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 17:01:08.991 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 17:01:08.991 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 17:01:08.991 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 17:01:08.991 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 17:01:08.992 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 17:02:58.242 | INFO     | test_task_control:test_task_control:38 - 开始任务开始用例通用校验和特有校验
+2025-06-06 17:02:58.242 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 17:02:58.243 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'START', 'id': 139, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-06 17:02:58.243 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 17:02:58.243 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 17:02:58.243 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 17:02:58.244 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 17:04:58.366 | INFO     | test_task_control:test_task_control:38 - 暂停任务开始用例通用校验和特有校验
+2025-06-06 17:04:58.366 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 17:04:58.366 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'PAUSE', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 17:04:58.366 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 17:04:58.366 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 17:04:58.367 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 17:04:58.367 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 17:05:28.504 | INFO     | test_task_control:test_task_control:38 - 继续任务开始用例通用校验和特有校验
+2025-06-06 17:05:28.505 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 17:05:28.505 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'RESUME', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 17:05:28.505 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 17:05:28.506 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 17:05:28.506 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 17:05:28.506 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 17:07:28.633 | INFO     | test_task_control:test_task_control:38 - 结束任务开始用例通用校验和特有校验
+2025-06-06 17:07:28.634 | INFO     | test_task_control:test_task_control:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-06 17:07:28.634 | INFO     | test_task_control:test_task_control:40 - 请求入参为:{'command': 'STOP', 'id': 139, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-06 17:07:28.634 | INFO     | test_task_control:test_task_control:41 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-06 17:07:28.634 | INFO     | test_task_control:test_task_control:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 17:07:28.634 | INFO     | test_task_control:test_task_control:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 17:07:28.634 | INFO     | test_task_control:test_task_control:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-06 18:18:43.481 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:38 - 手动回桩开始用例通用校验和特有校验
+2025-06-06 18:18:43.481 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-06 18:18:43.482 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求入参为:{'map_id': 51, 'point_type': 'POINT_STATION'}
+2025-06-06 18:18:43.482 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-06 18:18:43.482 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:46 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-06 18:18:43.483 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:51 - 未设置返参校验级别，使用最高级别进行报文校验

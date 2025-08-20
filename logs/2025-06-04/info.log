@@ -1,0 +1,12 @@
+2025-06-04 10:31:13.501 | INFO     | test_map_create:test_map_create:37 - 创建地图开始用例通用校验和特有校验
+2025-06-04 10:31:13.502 | INFO     | test_map_create:test_map_create:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-04 10:31:13.502 | INFO     | test_map_create:test_map_create:39 - 请求入参为:{'command': 'START'}
+2025-06-04 10:31:13.502 | INFO     | test_map_create:test_map_create:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-04 10:31:13.502 | INFO     | test_map_create:test_map_create:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-04 10:31:13.503 | INFO     | test_map_create:test_map_create:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-04 11:09:23.736 | INFO     | test_map_create:test_map_create:37 - 创建地图开始用例通用校验和特有校验
+2025-06-04 11:09:23.736 | INFO     | test_map_create:test_map_create:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/map/create
+2025-06-04 11:09:23.736 | INFO     | test_map_create:test_map_create:39 - 请求入参为:{'command': 'START'}
+2025-06-04 11:09:23.736 | INFO     | test_map_create:test_map_create:40 - 返回消息体为：{"success":false,"code":101,"message":"Service call failed","data":null}
+2025-06-04 11:09:23.737 | INFO     | test_map_create:test_map_create:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-04 11:09:23.737 | INFO     | test_map_create:test_map_create:50 - 未设置返参校验级别，使用最高级别进行报文校验

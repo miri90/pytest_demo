@@ -1,0 +1,159 @@
+{
+  "uid" : "9e465d73ad4af0fb",
+  "name" : "地图重定位",
+  "fullName" : "test_case.test_map_relocation.test_map_relocation.Test_map_relocation#test_map_relocation",
+  "historyId" : "9fce11deb2be9d77ecbd18296eed17dd",
+  "time" : {
+    "start" : 1754372828662,
+    "stop" : 1754372842603,
+    "duration" : 13941
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "change_wifi",
+    "time" : {
+      "start" : 1754372719078,
+      "stop" : 1754372719078,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "校验返回message是否为success",
+      "time" : {
+        "start" : 1754372832595,
+        "stop" : 1754372832595,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "判断响应消息体和指定返参格式是否一致",
+      "time" : {
+        "start" : 1754372832595,
+        "stop" : 1754372832595,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "校验接口响应时间是否超过指定响应时间",
+      "time" : {
+        "start" : 1754372832595,
+        "stop" : 1754372832595,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "校验code是否是200",
+      "time" : {
+        "start" : 1754372832595,
+        "stop" : 1754372832595,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 4,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "地图重定位"
+  }, {
+    "name" : "story",
+    "value" : "地图重定位"
+  }, {
+    "name" : "epic",
+    "value" : "T810自动化"
+  }, {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "tag",
+    "value" : "run(order=6)"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case.test_map_relocation"
+  }, {
+    "name" : "suite",
+    "value" : "test_map_relocation"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_map_relocation"
+  }, {
+    "name" : "host",
+    "value" : "PC-20250113YFOD"
+  }, {
+    "name" : "thread",
+    "value" : "22472-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_map_relocation.test_map_relocation"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "caseinfo",
+    "value" : "{'title': '地图重定位', 'sleep_time': 10, 'data': {'position': [0.6901951709769669, -4.523198835763317, 3.1373969233934638], 'mapId': \"select id from map where name ='预置地图_pre';\"}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "smoke", "run(order=6)" ]
+  },
+  "source" : "9e465d73ad4af0fb.json",
+  "parameterValues" : [ "{'title': '地图重定位', 'sleep_time': 10, 'data': {'position': [0.6901951709769669, -4.523198835763317, 3.1373969233934638], 'mapId': \"select id from map where name ='预置地图_pre';\"}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+}

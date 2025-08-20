@@ -1,0 +1,40 @@
+﻿{
+  "testcase": [
+    {
+      "title": "设置工作站",
+      "sleep_time": 1,
+      "data": {
+        "map_id": "select id from map where name ='预置地图_pre';",
+        "data":{
+          "POINT_STATION": [{
+              "name": "9","type": "poi","tag": "POINT_STATION",
+              "position": [0.202133,-3.05994,-3.09959],
+              "positionPic": null,"x": 453.054,"y": 854.998,"flag": false}]}
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ],
+  "test_diku": [
+    {
+      "title": "设置工作站-地库",
+      "sleep_time": 1,
+      "data": {
+        "map_id": "select id from map where name ='预置地图_pre';",
+        "data":{
+          "POINT_STATION": [{
+              "name": "2","type": "poi","tag": "POINT_STATION",
+              "position": [-1.8909,2.12731,0.0351551],
+              "positionPic": null,"x": -1.8909,"y": 2.12731,"flag": false}]}
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ]
+}

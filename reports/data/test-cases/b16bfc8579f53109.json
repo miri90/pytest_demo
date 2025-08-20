@@ -1,0 +1,162 @@
+{
+  "uid" : "b16bfc8579f53109",
+  "name" : "手动回桩",
+  "fullName" : "test_case.test_nav_point.test_nav_point_back.Test_nav_point_back#test_nav_point",
+  "historyId" : "0e492d7a10bf23bad6cbd3ba379b57b3",
+  "time" : {
+    "start" : 1754027366197,
+    "stop" : 1754027459836,
+    "duration" : 93639
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "change_wifi",
+    "time" : {
+      "start" : 1754026842115,
+      "stop" : 1754026842115,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "校验返回message是否为success",
+      "time" : {
+        "start" : 1754027369821,
+        "stop" : 1754027369821,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "判断响应消息体和指定返参格式是否一致",
+      "time" : {
+        "start" : 1754027369821,
+        "stop" : 1754027369821,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "校验接口响应时间是否超过指定响应时间",
+      "time" : {
+        "start" : 1754027369821,
+        "stop" : 1754027369821,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "校验code是否是200",
+      "time" : {
+        "start" : 1754027369821,
+        "stop" : 1754027369821,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 4,
+    "hasContent" : true,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "epic",
+    "value" : "T810自动化"
+  }, {
+    "name" : "feature",
+    "value" : "任务后回桩"
+  }, {
+    "name" : "story",
+    "value" : "任务后回桩"
+  }, {
+    "name" : "tag",
+    "value" : "run(order=-20)"
+  }, {
+    "name" : "tag",
+    "value" : "nav"
+  }, {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case.test_nav_point"
+  }, {
+    "name" : "suite",
+    "value" : "test_nav_point_back"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_nav_point_back"
+  }, {
+    "name" : "host",
+    "value" : "PC-20250113YFOD"
+  }, {
+    "name" : "thread",
+    "value" : "12248-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_nav_point.test_nav_point_back"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "caseinfo",
+    "value" : "{'title': '手动回桩', 'sleep_time': 90, 'data': {'map_id': \"select id from map where name ='预置地图_pre';\", 'point_type': 'POINT_STATION'}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "nav", "run(order=-20)", "smoke" ]
+  },
+  "source" : "b16bfc8579f53109.json",
+  "parameterValues" : [ "{'title': '手动回桩', 'sleep_time': 90, 'data': {'map_id': \"select id from map where name ='预置地图_pre';\", 'point_type': 'POINT_STATION'}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+}

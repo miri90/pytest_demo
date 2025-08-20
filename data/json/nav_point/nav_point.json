@@ -1,0 +1,17 @@
+﻿{
+  "testcase": [
+    {
+      "title": "手动回桩",
+      "sleep_time": 90,
+      "data": {
+        "map_id": "select id from map where name ='预置地图_pre';",
+        "point_type":"POINT_STATION"
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ]
+}

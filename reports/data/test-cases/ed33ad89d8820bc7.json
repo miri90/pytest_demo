@@ -1,0 +1,159 @@
+{
+  "uid" : "ed33ad89d8820bc7",
+  "name" : "继续任务",
+  "fullName" : "test_case.test_task_control.test_task_control.Test_task_control#test_task_control",
+  "historyId" : "1a7602d8a1e28e4603ebb827d85038c4",
+  "time" : {
+    "start" : 1754027213197,
+    "stop" : 1754027336789,
+    "duration" : 123592
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "change_wifi",
+    "time" : {
+      "start" : 1754026842115,
+      "stop" : 1754026842115,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "校验返回message是否为success",
+      "time" : {
+        "start" : 1754027216775,
+        "stop" : 1754027216775,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "判断响应消息体和指定返参格式是否一致",
+      "time" : {
+        "start" : 1754027216775,
+        "stop" : 1754027216775,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "校验接口响应时间是否超过指定响应时间",
+      "time" : {
+        "start" : 1754027216775,
+        "stop" : 1754027216775,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "校验code是否是200",
+      "time" : {
+        "start" : 1754027216775,
+        "stop" : 1754027216775,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 4,
+    "hasContent" : true,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "任务控制"
+  }, {
+    "name" : "story",
+    "value" : "任务控制"
+  }, {
+    "name" : "epic",
+    "value" : "T810自动化"
+  }, {
+    "name" : "tag",
+    "value" : "run(order=99)"
+  }, {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case.test_task_control"
+  }, {
+    "name" : "suite",
+    "value" : "test_task_control"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_task_control"
+  }, {
+    "name" : "host",
+    "value" : "PC-20250113YFOD"
+  }, {
+    "name" : "thread",
+    "value" : "12248-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_task_control.test_task_control"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "caseinfo",
+    "value" : "{'title': '继续任务', 'sleep_time': 120, 'data': {'command': 'RESUME', 'id': \"select id from task where map_id=(select id from map where name ='预置地图_pre') order by update_time desc limit 1;\", 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "run(order=99)", "smoke" ]
+  },
+  "source" : "ed33ad89d8820bc7.json",
+  "parameterValues" : [ "{'title': '继续任务', 'sleep_time': 120, 'data': {'command': 'RESUME', 'id': \"select id from task where map_id=(select id from map where name ='预置地图_pre') order by update_time desc limit 1;\", 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+}

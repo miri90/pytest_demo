@@ -1,0 +1,44 @@
+env: test_810
+test_50:
+  #50机型测试环境信息
+  base_config:
+    url: http://192.168.124.2:8090
+    check_info:
+      # 统一校验信息配置
+      total_seconds: 1
+test_810:
+  case_name: testcase  #test_diku testcase
+  #810机型测试环境信息
+  base_config:
+    url1: http://192.168.124.2:8090
+    url: http://192.168.12.1:8090
+    header:
+      accept: "*/*"
+      Content-Type: "application/json"
+  wifi_config:
+    name: "200123DC"
+    psw: "xzkjxzkj"
+  server_info:
+    hostname: "192.168.124.2"
+    username: "xzrobot"
+    password: "I1psE9jzkB6HBiDvJvhycw=="
+    sql_path: "/userdata/xzrobot/database/robot_sc80.db"
+  check_info:
+    # 统一校验信息配置
+    message: "success"
+  # 接口返回时间应低于多少s
+  total_seconds: 20
+  # 预置地图信息，命名为pre_map_info即为使用，其他为信息备份
+  # 5楼地图
+  pre_map_info:
+    map_file: "map_5f.tar.gz"
+    map_name: "预置地图_pre"
+    map_floor: "5F"
+    map_building: "霞智科技C17"
+    map_uuid: 1751441043400
+  pre_map_info_diku:
+    map_file: "map_diku.tar.gz"
+    map_name: "预置地图_pre"
+    map_floor: "-1F"
+    map_building: "霞智科技C17"
+    map_uuid: 1744856918223

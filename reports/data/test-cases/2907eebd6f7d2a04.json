@@ -1,0 +1,159 @@
+{
+  "uid" : "2907eebd6f7d2a04",
+  "name" : "更新障碍物-5F",
+  "fullName" : "test_case.test_cover_update.test_cover_update.Test_cover_update#test_cover_update",
+  "historyId" : "42af15d818fa22b5f665c978f3c88d8a",
+  "time" : {
+    "start" : 1754026945074,
+    "stop" : 1754026951681,
+    "duration" : 6607
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "change_wifi",
+    "time" : {
+      "start" : 1754026842115,
+      "stop" : 1754026842115,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "校验返回message是否为success",
+      "time" : {
+        "start" : 1754026950679,
+        "stop" : 1754026950679,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "判断响应消息体和指定返参格式是否一致",
+      "time" : {
+        "start" : 1754026950679,
+        "stop" : 1754026950679,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "校验接口响应时间是否超过指定响应时间",
+      "time" : {
+        "start" : 1754026950679,
+        "stop" : 1754026950679,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "校验code是否是200",
+      "time" : {
+        "start" : 1754026950679,
+        "stop" : 1754026950679,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 4,
+    "hasContent" : true,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "地图管理"
+  }, {
+    "name" : "epic",
+    "value" : "T810自动化"
+  }, {
+    "name" : "story",
+    "value" : "清空覆盖物"
+  }, {
+    "name" : "tag",
+    "value" : "business"
+  }, {
+    "name" : "tag",
+    "value" : "run(order=5)"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case.test_cover_update"
+  }, {
+    "name" : "suite",
+    "value" : "test_cover_update"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_cover_update"
+  }, {
+    "name" : "host",
+    "value" : "PC-20250113YFOD"
+  }, {
+    "name" : "thread",
+    "value" : "12248-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_cover_update.test_cover_update"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "caseinfo",
+    "value" : "{'title': '更新障碍物-5F', 'sleep_time': 1, 'data': {'map_id': \"select id from map where name ='预置地图_pre';\", 'data': {'AREA_DECELERATE': [{'id': -283789512, 'isShow': True, 'name': '减速区1', 'position': [-1.47856, 8.84864, 2.73973, 8.84864, 3.01634, 3.3856, -1.82433, 3.66221], 'pushdata': [[419.44, 616.826], [503.806, 616.826], [509.339, 726.087], [412.525, 720.555]], 'tag': 'AREA_DECELERATE', 'type': 'area'}], 'AREA_DISPATCH': [{'id': -283741183, 'isShow': True, 'name': '调度区1', 'position': [22.3099, 10.0934, 22.0333, 2.97069, 34.1349, 3.2473, 33.9966, 10.3008], 'pushdata': [[895.209, 591.931], [889.677, 734.385], [1131.71, 728.853], [1128.94, 587.782]], 'tag': 'AREA_DISPATCH', 'type': 'area'}], 'AREA_DUMP': [{'id': -283777547, 'isShow': True, 'name': '地堆区1', 'position': [-1.82433, 2.97069, 3.84617, 3.10899, 4.12278, -16.7378, -2.4467, -17.2218], 'pushdata': [[412.525, 734.385], [525.935, 731.619], [531.467, 1128.55], [400.078, 1138.24]], 'tag': 'AREA_DUMP', 'type': 'area'}], 'AREA_FORBIDEN': [{'id': -284043659, 'isShow': True, 'name': '禁行区1', 'position': [6.0693, 1.3543, 17.1259, 1.2328, 17.3081, -7.576, 6.0693, -7.87975], 'pushdata': [[570.398, 766.713], [791.529, 769.143], [795.174, 945.319], [570.398, 951.394]], 'tag': 'AREA_FORBIDEN', 'type': 'area'}, {'id': -283946101, 'isShow': True, 'name': '禁行区2', 'position': [-4.86288, 11.3156, -4.25754, 10.5268, 34.4661, 10.9581, 34.6817, -17.0141, -4.0727, -17.4454, -4.22673, 10.496, -4.91665, 11.3672, -4.44237, -18.3696, 7.26405, -18.2463, 35.4211, -17.7226, 34.9282, 11.7591], 'pushdata': [[351.754, 567.487], [363.861, 583.262], [1138.33, 574.637], [1142.65, 1134.08], [367.558, 1142.71], [364.477, 583.879], [350.679, 566.456], [360.164, 1161.19], [594.293, 1158.73], [1157.43, 1148.25], [1147.58, 558.617]], 'tag': 'AREA_FORBIDEN', 'type': 'area'}], 'AREA_MOVE': [{'id': -283818945, 'isShow': True, 'name': '可移动物体区1', 'position': [21.2726, 2.69408, 31.9912, 2.41747, 32.0604, -9.61506, 21.2726, -9.61506], 'pushdata': [[874.463, 739.918], [1088.84, 745.45], [1090.22, 986.1], [874.463, 986.1]], 'tag': 'AREA_MOVE', 'type': 'area'}], 'AREA_NARROW_ALLEYWAY': [{'id': -283765316, 'isShow': True, 'name': '窄巷道1', 'position': [20.3045, 2.90153, 32.7519, 3.31645, 32.821, -12.1045, 20.3045, -12.4503], 'pushdata': [[855.101, 735.768], [1104.05, 727.47], [1105.43, 1035.89], [855.101, 1042.81]], 'tag': 'AREA_NARROW_ALLEYWAY', 'type': 'area'}], 'AREA_NO_WASH': [{'id': -283864547, 'isShow': True, 'name': '禁洗区1', 'position': [7.02718, 7.25814, 16.916, 7.39644, 17.1234, 3.45475, 6.95803, 3.2473], 'pushdata': [[589.555, 648.636], [787.331, 645.87], [791.481, 724.704], [588.172, 728.853]], 'tag': 'AREA_NO_WASH', 'type': 'area'}, {'id': -283804379, 'isShow': True, 'name': '禁洗区2', 'position': [16.916, 7.18898, 22.1024, 7.53475, 21.6875, 3.3856, 17.1234, 3.31645], 'pushdata': [[787.331, 650.019], [891.06, 643.104], [882.762, 726.087], [791.481, 727.47]], 'tag': 'AREA_NO_WASH', 'type': 'area'}], 'AREA_SLOPE': [{'id': -283841684, 'isShow': True, 'name': '坡道区域1', 'position': [4.12278, 7.32729, 6.88888, 7.32729, 6.88888, 3.3856, 4.12278, 3.3856], 'pushdata': [[531.467, 647.253], [586.789, 647.253], [586.789, 726.087], [531.467, 726.087]], 'speed': 2, 'tag': 'AREA_SLOPE', 'type': 'area'}], 'AREA_WIDE_ALLEYWAY': [{'id': -283753459, 'isShow': True, 'name': '宽巷道1', 'position': [9.51667, -9.75336, 9.58582, -16.6686, 31.3688, -16.9452, 31.1614, -9.47675], 'pushdata': [[639.345, 988.866], [640.728, 1127.17], [1076.39, 1132.7], [1072.24, 983.334]], 'tag': 'AREA_WIDE_ALLEYWAY', 'type': 'area'}], 'POINT_STATION': [{'angle': -3.12917, 'flag': False, 'id': -284078493, 'isShow': True, 'name': '9', 'position': [0.0693109, -3.11594, -3.12917], 'pushdata': [[450.398, 856.118]], 'tag': 'POINT_STATION', 'type': 'poi', 'x': 0.0693109, 'y': -3.11594}]}}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "run(order=5)", "business" ]
+  },
+  "source" : "2907eebd6f7d2a04.json",
+  "parameterValues" : [ "{'title': '更新障碍物-5F', 'sleep_time': 1, 'data': {'map_id': \"select id from map where name ='预置地图_pre';\", 'data': {'AREA_DECELERATE': [{'id': -283789512, 'isShow': True, 'name': '减速区1', 'position': [-1.47856, 8.84864, 2.73973, 8.84864, 3.01634, 3.3856, -1.82433, 3.66221], 'pushdata': [[419.44, 616.826], [503.806, 616.826], [509.339, 726.087], [412.525, 720.555]], 'tag': 'AREA_DECELERATE', 'type': 'area'}], 'AREA_DISPATCH': [{'id': -283741183, 'isShow': True, 'name': '调度区1', 'position': [22.3099, 10.0934, 22.0333, 2.97069, 34.1349, 3.2473, 33.9966, 10.3008], 'pushdata': [[895.209, 591.931], [889.677, 734.385], [1131.71, 728.853], [1128.94, 587.782]], 'tag': 'AREA_DISPATCH', 'type': 'area'}], 'AREA_DUMP': [{'id': -283777547, 'isShow': True, 'name': '地堆区1', 'position': [-1.82433, 2.97069, 3.84617, 3.10899, 4.12278, -16.7378, -2.4467, -17.2218], 'pushdata': [[412.525, 734.385], [525.935, 731.619], [531.467, 1128.55], [400.078, 1138.24]], 'tag': 'AREA_DUMP', 'type': 'area'}], 'AREA_FORBIDEN': [{'id': -284043659, 'isShow': True, 'name': '禁行区1', 'position': [6.0693, 1.3543, 17.1259, 1.2328, 17.3081, -7.576, 6.0693, -7.87975], 'pushdata': [[570.398, 766.713], [791.529, 769.143], [795.174, 945.319], [570.398, 951.394]], 'tag': 'AREA_FORBIDEN', 'type': 'area'}, {'id': -283946101, 'isShow': True, 'name': '禁行区2', 'position': [-4.86288, 11.3156, -4.25754, 10.5268, 34.4661, 10.9581, 34.6817, -17.0141, -4.0727, -17.4454, -4.22673, 10.496, -4.91665, 11.3672, -4.44237, -18.3696, 7.26405, -18.2463, 35.4211, -17.7226, 34.9282, 11.7591], 'pushdata': [[351.754, 567.487], [363.861, 583.262], [1138.33, 574.637], [1142.65, 1134.08], [367.558, 1142.71], [364.477, 583.879], [350.679, 566.456], [360.164, 1161.19], [594.293, 1158.73], [1157.43, 1148.25], [1147.58, 558.617]], 'tag': 'AREA_FORBIDEN', 'type': 'area'}], 'AREA_MOVE': [{'id': -283818945, 'isShow': True, 'name': '可移动物体区1', 'position': [21.2726, 2.69408, 31.9912, 2.41747, 32.0604, -9.61506, 21.2726, -9.61506], 'pushdata': [[874.463, 739.918], [1088.84, 745.45], [1090.22, 986.1], [874.463, 986.1]], 'tag': 'AREA_MOVE', 'type': 'area'}], 'AREA_NARROW_ALLEYWAY': [{'id': -283765316, 'isShow': True, 'name': '窄巷道1', 'position': [20.3045, 2.90153, 32.7519, 3.31645, 32.821, -12.1045, 20.3045, -12.4503], 'pushdata': [[855.101, 735.768], [1104.05, 727.47], [1105.43, 1035.89], [855.101, 1042.81]], 'tag': 'AREA_NARROW_ALLEYWAY', 'type': 'area'}], 'AREA_NO_WASH': [{'id': -283864547, 'isShow': True, 'name': '禁洗区1', 'position': [7.02718, 7.25814, 16.916, 7.39644, 17.1234, 3.45475, 6.95803, 3.2473], 'pushdata': [[589.555, 648.636], [787.331, 645.87], [791.481, 724.704], [588.172, 728.853]], 'tag': 'AREA_NO_WASH', 'type': 'area'}, {'id': -283804379, 'isShow': True, 'name': '禁洗区2', 'position': [16.916, 7.18898, 22.1024, 7.53475, 21.6875, 3.3856, 17.1234, 3.31645], 'pushdata': [[787.331, 650.019], [891.06, 643.104], [882.762, 726.087], [791.481, 727.47]], 'tag': 'AREA_NO_WASH', 'type': 'area'}], 'AREA_SLOPE': [{'id': -283841684, 'isShow': True, 'name': '坡道区域1', 'position': [4.12278, 7.32729, 6.88888, 7.32729, 6.88888, 3.3856, 4.12278, 3.3856], 'pushdata': [[531.467, 647.253], [586.789, 647.253], [586.789, 726.087], [531.467, 726.087]], 'speed': 2, 'tag': 'AREA_SLOPE', 'type': 'area'}], 'AREA_WIDE_ALLEYWAY': [{'id': -283753459, 'isShow': True, 'name': '宽巷道1', 'position': [9.51667, -9.75336, 9.58582, -16.6686, 31.3688, -16.9452, 31.1614, -9.47675], 'pushdata': [[639.345, 988.866], [640.728, 1127.17], [1076.39, 1132.7], [1072.24, 983.334]], 'tag': 'AREA_WIDE_ALLEYWAY', 'type': 'area'}], 'POINT_STATION': [{'angle': -3.12917, 'flag': False, 'id': -284078493, 'isShow': True, 'name': '9', 'position': [0.0693109, -3.11594, -3.12917], 'pushdata': [[450.398, 856.118]], 'tag': 'POINT_STATION', 'type': 'poi', 'x': 0.0693109, 'y': -3.11594}]}}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+}

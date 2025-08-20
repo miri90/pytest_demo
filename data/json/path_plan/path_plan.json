@@ -1,0 +1,42 @@
+﻿{
+  "testcase": [
+    {
+      "title": "路径规划-矩形",
+      "sleep_time": 1,
+      "data": {
+        "map_id": "select id from map where name ='预置地图_pre';",
+        "name": "路径名称",
+        "path_id": -1,
+        "plan_type": "TYPE_GONG",
+        "path_type": "DRAW_AREA",
+        "area":[-1.87068,8.71403,3.35385,8.71403,2.56409,-13.7636,-1.93143,-13.7636],
+        "visible": 1
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ],
+  "test_diku": [
+    {
+      "title": "地库路径规划-矩形",
+      "sleep_time": 1,
+      "data": {
+        "map_id": "select id from map where name ='预置地图_pre';",
+        "name": "路径名称",
+        "path_id": -1,
+        "plan_type": "TYPE_GONG",
+        "path_type": "DRAW_AREA",
+        "area":[-1.87068,8.71403,3.35385,8.71403,2.56409,-13.7636,-1.93143,-13.7636],
+        "visible": 1
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ]
+}

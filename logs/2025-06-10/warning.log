@@ -1,0 +1,2 @@
+2025-06-10 15:28:00.847 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息near "oder": syntax error
+2025-06-10 15:28:00.848 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from map where name not like 'auto%' oder by update_time desc;

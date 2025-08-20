@@ -1,0 +1,21 @@
+﻿{
+  "method": "POST",
+  "inter_path": "/sc80_gateway/map/save",
+  "title": "保存地图",
+  "data": {},
+  "required_info": [],
+  "result_info": {
+    "only_suc": {
+      "校验1说明": ["code","200"]
+    }
+  },
+  "reData": {
+    "success":true,
+    "code":200,
+    "message":"success",
+    "data":{
+      "map_id":102,
+      "map_uuid":"1751967029728"
+    }
+  }
+}

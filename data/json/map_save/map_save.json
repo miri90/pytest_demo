@@ -1,0 +1,18 @@
+﻿{
+  "testcase": [
+    {
+      "title": "保存地图",
+      "sleep_time": 1,
+      "data": {
+        "building":"霞智科技C17",
+        "floor": "5F",
+        "map_name": "get_fun_date_num()"
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ]
+}

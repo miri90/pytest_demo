@@ -1,0 +1,79 @@
+2025-04-21 13:15:17.882 | INFO     | util.ForChangeWifi:for_change_wifi:61 - wifi连接成功
+2025-04-21 13:15:55.291 | INFO     | util.ForChangeWifi:for_change_wifi:61 - wifi连接成功
+2025-04-21 13:15:55.418 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-修改数据开始用例通用校验和特有校验
+2025-04-21 13:15:55.419 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:15:55.419 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-21 13:15:55.419 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:15:55.419 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:15:55.420 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:15:55.547 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-加一个用例开始用例通用校验和特有校验
+2025-04-21 13:15:55.547 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:15:55.547 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-21 13:15:55.548 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:15:55.548 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:15:55.548 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:15:55.708 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-恢复数据开始用例通用校验和特有校验
+2025-04-21 13:15:55.709 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:15:55.709 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-21 13:15:55.709 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:15:55.709 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:15:55.709 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:17:21.017 | INFO     | util.ForChangeWifi:for_change_wifi:61 - wifi连接成功
+2025-04-21 13:17:24.183 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-修改数据开始用例通用校验和特有校验
+2025-04-21 13:17:24.184 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:17:24.184 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-21 13:17:24.185 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:17:24.185 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:17:24.185 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:17:24.319 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-加一个用例开始用例通用校验和特有校验
+2025-04-21 13:17:24.320 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:17:24.320 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-21 13:17:24.320 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:17:24.320 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:17:24.321 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:17:24.487 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-恢复数据开始用例通用校验和特有校验
+2025-04-21 13:17:24.488 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:17:24.488 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-21 13:17:24.488 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:17:24.489 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:17:24.489 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:20:12.112 | INFO     | util.ForChangeWifi:for_change_wifi:61 - wifi连接成功
+2025-04-21 13:20:15.232 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-修改数据开始用例通用校验和特有校验
+2025-04-21 13:20:15.233 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:20:15.233 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-21 13:20:15.233 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:20:15.234 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:20:15.234 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:20:15.395 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-加一个用例开始用例通用校验和特有校验
+2025-04-21 13:20:15.395 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:20:15.396 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-21 13:20:15.396 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:20:15.396 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:20:15.396 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:20:15.529 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-恢复数据开始用例通用校验和特有校验
+2025-04-21 13:20:15.529 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:20:15.529 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-21 13:20:15.529 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:20:15.530 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:20:15.530 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:20:35.356 | INFO     | util.ForChangeWifi:for_change_wifi:61 - wifi连接成功
+2025-04-21 13:20:35.373 | INFO     | util.ForChangeWifi:for_change_wifi:61 - wifi连接成功
+2025-04-21 13:20:35.373 | INFO     | util.ForChangeWifi:for_change_wifi:61 - wifi连接成功
+2025-04-21 13:20:38.479 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-恢复数据开始用例通用校验和特有校验
+2025-04-21 13:20:38.479 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:20:38.480 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-21 13:20:38.480 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:20:38.480 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:20:38.481 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:20:38.498 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-加一个用例开始用例通用校验和特有校验
+2025-04-21 13:20:38.499 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:20:38.499 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': False}, 'driver_setting': {}}
+2025-04-21 13:20:38.499 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:20:38.500 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:20:38.500 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:35 - 获取当前Mcu配置-修改数据开始用例通用校验和特有校验
+2025-04-21 13:20:38.500 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:36 - 请求url地址为：http://192.168.124.2:8090/sc80_gateway/device/setting_set
+2025-04-21 13:20:38.501 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 请求入参为:{'reset': False, 'business_setting': {'supply_only_charge': True}, 'driver_setting': {}}
+2025-04-21 13:20:38.501 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-04-21 13:20:38.502 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:43 - 未设置单独返参，使用通用返参报文进行校验
+2025-04-21 13:20:38.502 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-04-21 13:20:38.500 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:48 - 未设置返参校验级别，使用最高级别进行报文校验

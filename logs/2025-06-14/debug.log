@@ -1,0 +1,791 @@
+2025-06-14 13:16:44.323 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:16:44.462 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:16:44.462 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:16:44.462 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 135, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:16:44.462 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:16:44.463 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:16:44.463 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:16:44.463 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:16:44.835 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:16:44.835 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:16:44.835 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 135, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:16:44.836 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:16:44.836 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:16:44.836 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:16:44.836 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:16:44.973 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:16:44.973 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:16:44.974 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 32, 'point_type': 'POINT_STATION'}
+2025-06-14 13:16:44.974 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:16:44.974 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:16:44.975 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:01.656 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:18:01.656 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from map where name not like 'auto%' order by update_time desc;
+2025-06-14 13:18:01.695 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:18:01.695 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from task where map_id=(select id from map where name not like 'auto%' order by update_time desc limit 1) order by update_time desc;
+2025-06-14 13:18:01.698 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:18:01.699 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from task where map_id=(select id from map where name not like 'auto%' order by update_time desc limit 1) order by update_time desc;
+2025-06-14 13:18:02.730 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:02.839 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:02.839 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:02.839 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:02.839 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:02.839 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:18:02.840 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:02.840 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:03.203 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:18:03.203 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:03.203 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:18:03.204 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:03.204 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:18:03.204 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:03.204 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:03.341 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:18:03.342 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:18:03.342 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:18:03.343 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-14 13:18:03.343 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:03.343 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:04.380 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:04.489 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:04.489 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:04.489 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:04.489 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:04.489 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:18:04.490 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:04.490 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:04.638 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:18:04.638 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:04.639 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:18:04.639 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:04.639 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:18:04.639 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:04.639 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:04.785 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:18:04.785 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:18:04.785 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:18:04.786 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-14 13:18:04.786 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:04.786 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:05.887 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:05.998 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:05.998 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:05.999 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:05.999 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:05.999 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:18:05.999 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:05.999 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:06.127 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:18:06.127 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:06.127 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:18:06.128 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:06.128 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:18:06.128 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:06.129 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:06.304 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:18:06.304 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:18:06.304 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:18:06.304 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-14 13:18:06.305 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:06.305 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:07.453 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:07.563 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:07.563 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:07.563 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:07.564 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:07.564 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:18:07.565 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:07.566 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:07.709 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:18:07.710 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:07.710 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:18:07.710 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:07.711 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:18:07.711 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:07.711 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:07.854 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:18:07.854 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:18:07.855 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:18:07.855 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-14 13:18:07.855 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:07.856 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:08.989 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:09.097 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:09.097 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:09.097 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:09.097 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:09.097 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:18:09.097 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:09.097 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:09.245 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:18:09.246 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:09.246 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:18:09.246 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:09.246 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:18:09.246 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:09.247 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:09.383 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:18:09.384 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:18:09.384 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:18:09.384 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-14 13:18:09.384 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:09.384 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:10.422 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:10.532 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:10.532 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:10.533 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:10.533 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:10.534 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:18:10.534 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:10.534 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:10.676 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:18:10.677 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:10.677 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:18:10.677 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:10.678 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:18:10.678 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:10.678 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:10.805 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:18:10.805 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:18:10.806 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:18:10.806 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-14 13:18:10.806 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:10.806 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:11.862 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:11.970 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:11.970 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:11.970 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:11.971 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:11.971 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:18:11.971 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:11.971 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:12.111 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:18:12.111 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:12.111 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:18:12.111 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:12.112 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:18:12.112 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:12.112 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:12.237 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:18:12.237 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:18:12.238 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:18:12.238 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-14 13:18:12.238 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:12.238 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:13.312 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:13.453 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:13.453 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:13.453 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:13.454 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:13.454 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:18:13.454 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:13.455 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:13.616 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:18:13.617 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:13.617 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:18:13.617 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:13.618 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:18:13.618 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:13.618 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:13.753 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:18:13.754 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:18:13.754 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:18:13.754 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-14 13:18:13.754 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:13.755 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:14.944 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:15.053 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:15.053 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:15.053 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:15.053 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:15.053 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:18:15.054 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:15.054 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:15.181 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:18:15.181 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:15.181 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:18:15.181 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:15.182 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:18:15.182 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:15.182 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:15.321 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:18:15.321 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:18:15.322 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:18:15.322 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-14 13:18:15.322 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:15.322 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:16.520 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:16.628 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:16.628 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:16.628 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:16.629 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:16.629 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:18:16.629 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:16.629 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:16.756 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:18:16.756 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:16.756 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:18:16.757 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:16.757 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:18:16.757 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:16.757 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:16.893 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:18:16.893 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:18:16.893 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:18:16.894 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-14 13:18:16.894 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:16.894 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:18:31.221 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:18:33.633 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:18:33.633 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:18:33.633 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:18:33.634 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:18:33.634 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:18:33.634 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:18:33.634 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:19:24.375 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:19:24.375 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:19:24.376 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:19:24.376 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:19:24.376 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:19:24.377 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:19:24.377 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:19:27.510 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:19:27.510 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:19:27.510 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:19:27.510 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:19:27.511 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:19:27.511 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:20:21.061 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:20:21.062 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from map where name not like 'auto%' order by update_time desc;
+2025-06-14 13:20:21.098 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:20:21.098 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from task where map_id=(select id from map where name not like 'auto%' order by update_time desc limit 1) order by update_time desc;
+2025-06-14 13:20:21.101 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:20:21.102 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from task where map_id=(select id from map where name not like 'auto%' order by update_time desc limit 1) order by update_time desc;
+2025-06-14 13:20:22.089 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:20:25.241 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:20:25.241 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:20:25.242 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:20:25.242 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:20:25.242 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:20:25.242 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:20:25.242 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:20:25.565 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:20:25.565 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:20:25.566 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:20:25.566 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:20:25.566 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:20:25.566 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:20:25.566 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:20:25.709 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:20:25.709 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:20:25.710 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:20:25.710 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:20:25.710 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:20:25.710 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:21:39.316 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:21:42.451 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:21:42.451 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:21:42.452 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 's', 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:21:42.452 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:21:42.452 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":502,"message":"载入任务失败","data":null}
+2025-06-14 13:21:42.452 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:21:42.452 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:21:42.686 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:21:42.686 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:21:42.686 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 's', 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:21:42.686 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:21:42.686 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":505,"message":"任务结束失败","data":null}
+2025-06-14 13:21:42.686 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:21:42.686 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:21:42.820 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:21:42.820 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:21:42.820 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 's', 'point_type': 'POINT_STATION'}
+2025-06-14 13:21:42.820 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:21:42.821 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:21:42.821 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:22:08.940 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:22:14.159 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:22:14.159 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:22:14.159 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:22:14.159 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:22:14.160 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:22:14.160 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:22:14.160 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:23:07.351 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:23:07.352 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:23:07.352 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:23:07.352 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:23:07.352 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:23:07.353 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:23:07.353 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:23:10.571 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:23:10.571 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:23:10.572 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:23:10.572 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:23:10.572 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:23:10.573 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:24:41.692 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:24:46.939 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:24:46.939 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:24:46.939 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:24:46.940 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:24:46.940 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:24:46.940 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:24:46.940 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:25:38.082 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:25:38.082 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:25:38.082 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:25:38.083 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:25:38.083 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:25:38.083 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:25:38.083 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:25:41.278 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:25:41.278 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:25:41.278 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:25:41.279 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:25:41.279 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:25:41.279 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:27:12.351 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:27:17.605 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:27:17.606 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:27:17.606 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:27:17.606 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:27:17.607 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:27:17.608 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:27:17.608 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:28:08.298 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:28:08.298 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:28:08.298 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:28:08.298 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:28:08.298 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:28:08.299 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:28:08.299 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:28:11.432 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:28:11.432 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:28:11.432 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:28:11.432 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:28:11.432 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:28:11.433 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:29:42.511 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:29:47.748 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:29:47.749 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:29:47.749 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:29:47.749 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:29:47.749 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:29:47.750 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:29:47.751 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:30:42.210 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:30:42.210 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:30:42.211 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:30:42.211 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:30:42.211 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:30:42.211 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:30:42.211 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:30:45.378 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:30:45.379 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:30:45.379 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:30:45.379 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:30:45.379 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:30:45.379 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:32:16.471 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:32:21.800 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:32:21.800 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:32:21.800 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:32:21.800 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:32:21.801 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:32:21.801 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:32:21.801 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:33:12.635 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:33:12.636 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:33:12.636 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:33:12.636 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:33:12.636 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:33:12.636 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:33:12.636 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:33:15.766 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:33:15.767 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:33:15.767 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:33:15.767 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:33:15.767 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:33:15.768 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:34:46.971 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:34:52.294 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:34:52.295 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:34:52.295 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:34:52.295 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:34:52.295 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:34:52.296 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:34:52.296 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:35:47.223 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:35:47.223 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:35:47.223 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:35:47.223 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:35:47.224 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:35:47.224 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:35:47.224 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:35:50.355 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:35:50.355 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:35:50.355 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:35:50.355 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:35:50.356 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:35:50.356 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:37:21.508 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:37:26.853 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:37:26.854 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:37:26.854 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:37:26.854 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:37:26.854 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:37:26.854 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:37:26.855 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:38:21.692 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:38:21.692 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:38:21.692 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:38:21.693 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:38:21.693 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:38:21.693 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:38:21.693 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:38:24.886 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:38:24.887 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:38:24.887 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:38:24.887 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:38:24.887 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:38:24.887 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:39:56.059 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:40:01.319 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:40:01.320 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:40:01.320 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:40:01.320 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:40:01.321 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:40:01.321 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:40:01.321 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:40:53.340 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:40:53.340 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:40:53.341 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:40:53.341 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:40:53.341 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:40:53.341 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:40:53.341 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:40:56.512 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:40:56.512 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:40:56.512 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:40:56.512 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:40:56.512 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:40:56.512 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:42:27.599 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:42:32.930 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:42:32.930 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:42:32.930 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:42:32.930 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:42:32.930 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:42:32.931 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:42:32.931 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:43:23.258 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:43:23.258 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:43:23.258 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:43:23.258 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:43:23.258 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:43:23.259 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:43:23.259 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:43:26.434 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:43:26.435 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:43:26.435 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:43:26.435 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:43:26.435 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:43:26.435 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:44:57.616 | INFO     | util.ForSftpDownload:download_folder_via_sftp:36 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:45:02.857 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 13:45:02.857 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:45:02.858 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 76, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 13:45:02.858 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:45:02.858 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:45:02.858 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:45:02.858 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:45:53.282 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 13:45:53.282 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 13:45:53.282 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 76, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 13:45:53.282 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 13:45:53.282 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:45:53.283 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:45:53.283 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:45:56.450 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 13:45:56.450 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 13:45:56.450 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 13:45:56.450 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:45:56.451 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:45:56.451 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:51:57.254 | INFO     | util.ForSftpDownload:download_folder_via_sftp:40 - robot_sc80.db文件下载或更新成功
+2025-06-14 13:52:00.392 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改满电数值为100%，有效值50-100开始用例通用校验和特有校验
+2025-06-14 13:52:00.392 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-14 13:52:00.392 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_full_percent': 100}, 'driver_setting': {}}
+2025-06-14 13:52:00.393 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:52:00.393 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:52:00.393 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:52:01.575 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改再次充电数值为90%开始用例通用校验和特有校验
+2025-06-14 13:52:01.575 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-14 13:52:01.575 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_drop_recharge_threshold': 90}, 'driver_setting': {}}
+2025-06-14 13:52:01.575 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:52:01.575 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:52:01.575 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:52:02.738 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改补给再次开始任务电量为50%，有效值50-100开始用例通用校验和特有校验
+2025-06-14 13:52:02.738 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-14 13:52:02.738 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_resume_task_soc': 50}, 'driver_setting': {}}
+2025-06-14 13:52:02.738 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:52:02.738 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:52:02.738 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:52:03.865 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水整体加水超时时间为10分钟，最小15？开始用例通用校验和特有校验
+2025-06-14 13:52:03.865 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-14 13:52:03.865 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_over_times_min': 15}, 'driver_setting': {}}
+2025-06-14 13:52:03.865 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:52:03.865 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:52:03.866 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:52:05.054 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水液位无变化超时时间为2分钟，有效值1-10开始用例通用校验和特有校验
+2025-06-14 13:52:05.055 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-14 13:52:05.055 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_check_clean_water_level_times_min': 2}, 'driver_setting': {}}
+2025-06-14 13:52:05.055 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:52:05.055 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:52:05.055 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:52:06.184 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-14 13:52:06.184 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-14 13:52:06.184 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_clean_height': 10}, 'driver_setting': {}}
+2025-06-14 13:52:06.185 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:52:06.185 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:52:06.185 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:52:07.309 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改污水告警量为70%，防止排污溢出开始用例通用校验和特有校验
+2025-06-14 13:52:07.309 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-14 13:52:07.310 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_sewage_height': 70}, 'driver_setting': {}}
+2025-06-14 13:52:07.310 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:52:07.310 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:52:07.310 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:52:08.536 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改污水告警量为70%，防止排污溢出开始用例通用校验和特有校验
+2025-06-14 13:52:08.537 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-14 13:52:08.537 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'debug_no_wash_mode': False}, 'driver_setting': {}}
+2025-06-14 13:52:08.537 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:52:08.537 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:52:08.537 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 13:52:09.664 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改任务电量告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-14 13:52:09.665 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-14 13:52:09.665 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_soc': 10}, 'driver_setting': {}}
+2025-06-14 13:52:09.665 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 13:52:09.665 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 13:52:09.665 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 14:13:33.339 | DEBUG    | __main__:download_folder_via_sftp:31 - 708185.9292366505
+2025-06-14 14:13:36.987 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:36.988 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.098 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.098 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.210 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.210 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.318 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.318 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.429 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.429 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.541 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.541 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.649 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.649 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.759 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.759 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.870 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.870 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.980 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:37.980 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.091 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.091 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.199 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.200 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.309 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.310 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.419 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.419 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.530 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.531 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.642 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.642 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.753 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.754 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.864 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.864 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.976 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:38.977 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.084 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.084 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.193 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.194 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.302 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.302 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.414 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.415 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.523 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.523 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.635 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.635 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.743 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.744 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.855 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.856 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.965 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:39.966 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.075 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.075 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.187 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.187 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.296 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.296 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.408 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.408 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.518 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.519 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.630 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.630 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.739 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.740 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.850 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.850 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.961 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:40.961 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.073 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.073 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.183 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.183 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.294 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.294 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.405 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.406 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.516 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.516 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.625 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.626 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.737 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.737 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.849 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.850 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.959 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:41.960 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.069 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.069 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.180 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.181 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.291 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.292 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.401 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.401 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.513 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.513 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.624 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.625 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.735 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.735 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.847 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.847 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.958 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:42.959 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.068 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.069 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.179 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.180 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.289 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.289 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.400 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.400 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.512 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.512 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.623 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.624 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.734 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.734 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.843 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.844 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.955 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:43.955 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.064 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.064 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.176 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.176 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.285 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.286 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.396 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.396 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.505 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.505 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.617 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.617 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.728 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.729 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.840 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.840 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.952 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:44.952 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.062 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.062 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.173 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.173 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.285 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.285 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.393 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.394 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.503 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.503 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.615 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.616 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.725 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.725 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.836 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.837 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.946 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:45.946 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.056 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.057 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.166 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.166 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.277 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.278 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.387 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.387 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.498 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.498 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.608 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.608 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.719 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.720 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.829 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.829 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.940 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:46.940 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:47.050 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:47.050 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:47.159 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:47.159 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:47.271 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:47.272 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:47.381 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:47.382 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:47.491 | DEBUG    | __main__:download_folder_via_sftp:43 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:13:47.492 | DEBUG    | __main__:download_folder_via_sftp:49 - -rw-r--r--   1 1000     1000       872448 14 Jun 14:13 ?,872448
+2025-06-14 14:17:12.325 | DEBUG    | __main__:download_folder_via_sftp:31 - 708404.9152817726
+2025-06-14 14:17:43.905 | DEBUG    | __main__:download_folder_via_sftp:31 - 708436.4941697121
+2025-06-14 14:17:44.410 | DEBUG    | __main__:download_folder_via_sftp:44 - 872448,872448
+2025-06-14 14:17:44.411 | DEBUG    | __main__:download_folder_via_sftp:46 - 872448,872448
+2025-06-14 14:22:08.136 | DEBUG    | util.ForSftpDownload:download_folder_via_sftp:31 - 708700.7262079716
+2025-06-14 14:22:08.600 | DEBUG    | util.ForSftpDownload:download_folder_via_sftp:44 - 872448,872448
+2025-06-14 14:22:08.601 | DEBUG    | util.ForSftpDownload:download_folder_via_sftp:46 - 872448,872448
+2025-06-14 14:22:09.716 | INFO     | test_task_control:test_task_control:39 - 开始任务开始用例通用校验和特有校验
+2025-06-14 14:22:09.716 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 14:22:09.716 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'START', 'id': 89, 'type': 'TASK_TYPE_REMOTE', 'pending_task_id': 0}
+2025-06-14 14:22:09.717 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 14:22:09.717 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":false,"code":514,"message":"任务重复开始","data":null}
+2025-06-14 14:22:09.717 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 14:22:09.717 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 14:22:10.035 | INFO     | test_task_control:test_task_control:39 - 结束任务开始用例通用校验和特有校验
+2025-06-14 14:22:10.035 | INFO     | test_task_control:test_task_control:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/task/control
+2025-06-14 14:22:10.036 | INFO     | test_task_control:test_task_control:41 - 请求入参为:{'command': 'STOP', 'id': 89, 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}
+2025-06-14 14:22:10.036 | INFO     | test_task_control:test_task_control:42 - 请求header为:{'accept': '*/*', 'Content-Type': 'application/json'}
+2025-06-14 14:22:10.036 | INFO     | test_task_control:test_task_control:43 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 14:22:10.036 | INFO     | test_task_control:test_task_control:48 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 14:22:10.037 | INFO     | test_task_control:test_task_control:53 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-14 14:22:13.172 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-14 14:22:13.173 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-14 14:22:13.173 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 43, 'point_type': 'POINT_STATION'}
+2025-06-14 14:22:13.173 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-14 14:22:13.173 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-14 14:22:13.173 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验

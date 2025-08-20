@@ -1,0 +1,64 @@
+﻿{
+  "testcase": [
+    {
+      "title": "开始任务",
+      "sleep_time": 120,
+      "data": {
+        "command": "START",
+        "id": "select id from task where map_id=(select id from map where name ='预置地图_pre') order by update_time desc limit 1;",
+        "type": "TASK_TYPE_REMOTE",
+        "pending_task_id": 0
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    },
+    {
+      "title": "暂停任务",
+      "sleep_time": 5,
+      "data": {
+        "command": "PAUSE",
+        "id": "select id from task where map_id=(select id from map where name ='预置地图_pre') order by update_time desc limit 1;",
+        "type": "TASK_TYPE_HMI",
+        "pending_task_id": 0
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    },
+    {
+      "title": "继续任务",
+      "sleep_time": 120,
+      "data": {
+        "command": "RESUME",
+        "id": "select id from task where map_id=(select id from map where name ='预置地图_pre') order by update_time desc limit 1;",
+        "type": "TASK_TYPE_HMI",
+        "pending_task_id": 0
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    },
+    {
+      "title": "结束任务",
+      "sleep_time": 3,
+      "data": {
+        "command": "STOP",
+        "id": "select id from task where map_id=(select id from map where name ='预置地图_pre') order by update_time desc limit 1;",
+        "type": "TASK_TYPE_HMI",
+        "pending_task_id": 0
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "testcase": [
+    {
+      "title": "创建地图",
+      "sleep_time": 10,
+      "data": {
+        "command":"START"
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ]
+}

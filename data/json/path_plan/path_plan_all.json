@@ -1,0 +1,24 @@
+﻿{
+  "method": "POST",
+  "inter_path": "/sc80_gateway/path/plan",
+  "title": "路径规划",
+  "data": {},
+  "required_info": [],
+  "result_info": {
+    "only_suc": {
+      "校验1说明": ["code","200"]
+    }
+  },
+  "reData": {
+    "success":true,
+    "code":200,
+    "message":"success",
+    "data":{
+      "pathId":316,
+      "visible":true,
+      "covPath":[[{"x":-0.0077642,"y":-13.1471}]],
+      "wallFollowPic": [[{"x":448.9,"y":1056.7}]],
+      "covPathPic":[[{"x":448.9,"y":1056.7}]],
+      "wallFollow": [[{"x":-0.0077642,"y":-13.1471}]]}
+  }
+}

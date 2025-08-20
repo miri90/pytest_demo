@@ -1,0 +1,101 @@
+[ {
+  "uid" : "7102288ab428441f",
+  "name" : "手动回桩",
+  "time" : {
+    "start" : 1754372868213,
+    "stop" : 1754372899429,
+    "duration" : 31216
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "8803848cc4d2a5ac",
+  "name" : "保存地图",
+  "time" : {
+    "start" : 1754372808196,
+    "stop" : 1754372814961,
+    "duration" : 6765
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "27f59371a250caa0",
+  "name" : "创建任务",
+  "time" : {
+    "start" : 1754372859549,
+    "stop" : 1754372868204,
+    "duration" : 8655
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "70e2f6c9f1550b23",
+  "name" : "设置工作站",
+  "time" : {
+    "start" : 1754372842614,
+    "stop" : 1754372847773,
+    "duration" : 5159
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "efbc2a29e652182b",
+  "name" : "切换地图",
+  "time" : {
+    "start" : 1754372814970,
+    "stop" : 1754372821919,
+    "duration" : 6949
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "9e465d73ad4af0fb",
+  "name" : "地图重定位",
+  "time" : {
+    "start" : 1754372828662,
+    "stop" : 1754372842603,
+    "duration" : 13941
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "2ff01d0ecf6d5ded",
+  "name" : "创建地图",
+  "time" : {
+    "start" : 1754372796732,
+    "stop" : 1754372808184,
+    "duration" : 11452
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "741e3f5960b78af6",
+  "name" : "更新障碍物-5F",
+  "time" : {
+    "start" : 1754372821928,
+    "stop" : 1754372828649,
+    "duration" : 6721
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "94557b5418711919",
+  "name" : "路径规划-矩形",
+  "time" : {
+    "start" : 1754372847783,
+    "stop" : 1754372859531,
+    "duration" : 11748
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "f22d95460f4c5fea",
+  "name" : "test_map_create",
+  "time" : {
+    "start" : 1754372719078,
+    "stop" : 1754372796715,
+    "duration" : 77637
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

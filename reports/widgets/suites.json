@@ -1,0 +1,70 @@
+{
+  "total" : 7,
+  "items" : [ {
+    "uid" : "88004c62d819c8a3ec1501c927ec7691",
+    "name" : "test_case.test_map",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 4,
+      "unknown" : 0,
+      "total" : 4
+    }
+  }, {
+    "uid" : "81ca7c5fc6490cbcc2bff4e3f29afb40",
+    "name" : "test_case.test_cover_update",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    }
+  }, {
+    "uid" : "6a236415d1d5edd10d541c9532878699",
+    "name" : "test_case.test_map_relocation",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    }
+  }, {
+    "uid" : "84a4e50066e3c754dc0c8002c3e9cd6e",
+    "name" : "test_case.test_station_point",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    }
+  }, {
+    "uid" : "efd44cc499b485daca5e34fca95cff2c",
+    "name" : "test_case.test_path_plan",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    }
+  }, {
+    "uid" : "65bd4e3cc47d2990ecaadb8539e25921",
+    "name" : "test_case.test_task_create",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    }
+  } ]
+}

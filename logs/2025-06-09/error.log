@@ -1,0 +1,3 @@
+2025-06-09 11:13:53.478 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查list index out of range
+2025-06-09 13:04:14.830 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查[WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+2025-06-09 13:12:43.995 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查list index out of range

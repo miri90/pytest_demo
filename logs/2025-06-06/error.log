@@ -1,0 +1,4 @@
+2025-06-06 13:34:39.454 | ERROR    | util.json_util:read_json:46 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查list index out of range
+2025-06-06 13:55:42.937 | ERROR    | util.json_util:read_json:46 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查list index out of range
+2025-06-06 14:02:58.790 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查list index out of range
+2025-06-06 14:08:21.267 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\map_delete\map_delete.json文件中的函数转换失败，请检查list index out of range

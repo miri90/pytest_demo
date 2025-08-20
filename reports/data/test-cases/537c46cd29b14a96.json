@@ -1,0 +1,91 @@
+{
+  "uid" : "537c46cd29b14a96",
+  "name" : "test_task_stop[caseinfo0]",
+  "fullName" : "test_case.test_task_control.test_task_stop.Test_task_stop#test_task_stop",
+  "historyId" : "7e640aabae9806ac201b5fdc740dbcff",
+  "time" : {
+    "start" : 1754027366191,
+    "stop" : 1754027366191,
+    "duration" : 0
+  },
+  "status" : "skipped",
+  "statusMessage" : "Skipped: unconditional skip",
+  "statusTrace" : "('D:\\\\pyFile\\\\XZ_Project\\\\test_case\\\\test_task_control\\\\test_task_stop.py', 29, 'Skipped: unconditional skip')",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "change_wifi",
+    "time" : {
+      "start" : 1754026842115,
+      "stop" : 1754026842115,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "任务控制"
+  }, {
+    "name" : "epic",
+    "value" : "T810自动化"
+  }, {
+    "name" : "story",
+    "value" : "任务结束"
+  }, {
+    "name" : "tag",
+    "value" : "run(order=-29)"
+  }, {
+    "name" : "tag",
+    "value" : "@pytest.mark.skip"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case.test_task_control"
+  }, {
+    "name" : "suite",
+    "value" : "test_task_stop"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_task_stop"
+  }, {
+    "name" : "host",
+    "value" : "PC-20250113YFOD"
+  }, {
+    "name" : "thread",
+    "value" : "12248-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_task_control.test_task_stop"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "caseinfo",
+    "value" : "{'title': '结束任务', 'sleep_time': 3, 'data': {'command': 'STOP', 'id': \"select id from task where map_id=(select id from map where name ='预置地图_pre') order by update_time desc limit 1;\", 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.skip", "run(order=-29)" ]
+  },
+  "source" : "537c46cd29b14a96.json",
+  "parameterValues" : [ "{'title': '结束任务', 'sleep_time': 3, 'data': {'command': 'STOP', 'id': \"select id from task where map_id=(select id from map where name ='预置地图_pre') order by update_time desc limit 1;\", 'type': 'TASK_TYPE_HMI', 'pending_task_id': 0}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+}

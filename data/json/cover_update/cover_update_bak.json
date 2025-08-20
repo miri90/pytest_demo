@@ -1,0 +1,19 @@
+﻿{
+  "testcase": [
+    {
+      "title": "更新障碍物",
+      "sleep_time": 1,
+      "data": {
+        "map_id": "select id from map where name ='预置地图_pre';",
+        "data": {
+          "POINT_STATION":[{"angle":0.0351551,"flag":false,"id":-129015300,"isShow":true,"name":"2","position":[-1.8909,2.12731,0.0351551],"pushdata":[[1609.06,1937.6]],"tag":"POINT_STATION","type":"poi","x":-1.8909,"y":2.12731}]
+        }
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ]
+}

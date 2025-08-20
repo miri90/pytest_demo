@@ -1,0 +1,13 @@
+﻿{
+  "method": "POST",
+  "inter_path": "/sc80_gateway/map/relocation",
+  "title": "地图重定位",
+  "data": {},
+  "required_info": [],
+  "result_info": {
+    "only_suc": {
+      "校验1说明": ["code","200"]
+    }
+  },
+  "reData": {"code":0,"data":null,"message":"接口请求成功","success":true}
+}

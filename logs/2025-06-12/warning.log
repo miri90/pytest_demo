@@ -1,0 +1,47 @@
+2025-06-12 18:47:58.207 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 18:50:45.440 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 18:53:22.694 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 18:54:20.145 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 18:57:22.902 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 18:58:24.171 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 19:02:30.937 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 19:10:24.354 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:11:11.222 | ERROR    | __main__:read_json:50 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:13:09.704 | ERROR    | __main__:read_json:50 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:14:07.350 | ERROR    | __main__:read_json:50 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:15:48.588 | ERROR    | __main__:read_json:53 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:18:43.914 | ERROR    | __main__:read_json:53 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:19:07.392 | ERROR    | __main__:read_json:53 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:24:01.385 | ERROR    | __main__:read_json:53 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:25:53.177 | ERROR    | __main__:read_json:53 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:26:09.989 | ERROR    | __main__:read_json:53 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:26:53.281 | ERROR    | util.json_util:read_json:53 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:27:02.542 | ERROR    | __main__:read_json:53 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:28:18.186 | ERROR    | __main__:read_json:53 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:28:47.451 | ERROR    | __main__:read_json:54 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:30:22.768 | ERROR    | __main__:read_json:54 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:32:26.417 | ERROR    | __main__:read_json:52 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:33:14.094 | ERROR    | __main__:read_json:52 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:33:14.096 | ERROR    | __main__:read_json:52 - D:\pyFile\XZ_Project\data\json\nav_point\nav_point.json文件中的函数转换失败，请检查local variable 'all_nodes' referenced before assignment
+2025-06-12 19:35:46.753 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:35:46.755 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\nav_point\nav_point.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:36:17.802 | ERROR    | util.json_util:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 19:37:59.470 | ERROR    | util.analy_json:get_data_node:53 - string indices must be integers
+2025-06-12 19:37:59.471 | ERROR    | util.analy_json:get_data_node:53 - string indices must be integers
+2025-06-12 19:38:58.831 | ERROR    | util.analy_json:get_data_node:56 - 'dict' object has no attribute 'read'
+2025-06-12 19:38:58.833 | ERROR    | util.analy_json:get_data_node:56 - 'dict' object has no attribute 'read'
+2025-06-12 19:39:58.601 | ERROR    | util.analy_json:get_data_node:55 - string indices must be integers
+2025-06-12 19:39:58.603 | ERROR    | util.analy_json:get_data_node:55 - string indices must be integers
+2025-06-12 19:40:15.945 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:40:15.946 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\nav_point\nav_point.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:42:17.904 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:42:17.905 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\nav_point\nav_point.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:42:44.760 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:42:44.762 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\nav_point\nav_point.json文件中的函数转换失败，请检查string indices must be integers
+2025-06-12 19:45:08.051 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 19:47:35.455 | ERROR    | __main__:read_json:50 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 19:48:55.985 | ERROR    | __main__:read_json:50 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 19:50:46.608 | ERROR    | __main__:read_json:50 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 19:52:25.262 | ERROR    | __main__:read_json:48 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 19:53:11.881 | ERROR    | __main__:read_json:49 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range
+2025-06-12 19:55:29.867 | ERROR    | __main__:read_json:48 - D:\pyFile\XZ_Project\data\json\task_control\task_control.json文件中的函数转换失败，请检查list index out of range

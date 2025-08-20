@@ -1,0 +1,13 @@
+﻿{
+  "method": "POST",
+  "inter_path": "/sc80_gateway/station_point/update",
+  "title": "设置工作站和停靠点",
+  "data": {},
+  "required_info": [],
+  "result_info": {
+    "only_suc": {
+      "校验1说明": ["code","200"]
+    }
+  },
+  "reData": {"success":true,"code":200,"message":"success","data":null}
+}

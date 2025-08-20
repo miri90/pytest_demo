@@ -1,0 +1,22 @@
+﻿{
+  "method": "POST",
+  "inter_path": "/sc80_gateway/map/choose",
+  "title": "选择地图",
+  "data": {},
+  "required_info": [],
+  "result_info": {
+    "only_suc": {
+      "校验1说明": ["code","200"]
+    }
+  },
+  "reData": {
+    "success":true,
+    "code":200,
+    "message":"success",
+    "data":
+    {
+      "id":115,
+      "uuid":"1751441043400"
+    }
+  }
+}

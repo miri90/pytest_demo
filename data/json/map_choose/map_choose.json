@@ -1,0 +1,56 @@
+﻿{
+  "testcase": [
+    {
+      "title": "选择地图,全条件查询",
+      "sleep_time": 1,
+      "data": {
+        "building": "霞智科技C17",
+        "floor": "5F",
+        "name": "预置地图_pre"
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    },
+    {
+      "title": "选择地图,查询全部地图",
+      "sleep_time": 1,
+      "data": {},
+      "reDataFlag": "N",
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    },
+    {
+      "title": "选择地图,查询楼层",
+      "sleep_time": 1,
+      "data": {
+        "building": "霞智科技C17"
+      },
+      "reDataFlag": "N",
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    },
+    {
+      "title": "选择地图,查询地图名称信息",
+      "sleep_time": 1,
+      "data": {
+        "building": "霞智科技C17",
+        "floor": "5F"
+      },
+      "reDataFlag": "N",
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ]
+}

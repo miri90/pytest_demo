@@ -1,0 +1,342 @@
+2025-06-11 13:17:14.775 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:17:14.775 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:17:14.775 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:17:14.776 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:17:14.776 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:17:14.776 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:21:32.046 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:21:32.046 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:21:32.046 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:21:32.046 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:21:32.046 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:21:32.047 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:23:32.193 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:23:32.193 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:23:32.193 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:23:32.193 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:23:32.194 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:23:32.194 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:25:32.330 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:25:32.330 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:25:32.330 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:25:32.331 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:25:32.331 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:25:32.331 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:27:32.458 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:27:32.458 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:27:32.458 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:27:32.458 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:27:32.458 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:27:32.459 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:29:32.587 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:29:32.587 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:29:32.587 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:29:32.587 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:29:32.588 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:29:32.588 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:31:32.717 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:31:32.718 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:31:32.718 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:31:32.718 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:31:32.718 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:31:32.719 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:33:32.852 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:33:32.852 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:33:32.852 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:33:32.852 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:33:32.852 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:33:32.852 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:35:32.999 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:35:32.999 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:35:32.999 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:35:33.000 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:35:33.000 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:35:33.000 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:37:33.138 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:37:33.138 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:37:33.138 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:37:33.139 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:37:33.139 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:37:33.139 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:39:33.273 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:39:33.273 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:39:33.273 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:39:33.273 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:39:33.273 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:39:33.274 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:41:33.410 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:41:33.411 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:41:33.411 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:41:33.411 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:41:33.412 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:41:33.412 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:43:33.554 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:43:33.555 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:43:33.555 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:43:33.555 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:43:33.555 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:43:33.556 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:45:33.690 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:45:33.690 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:45:33.690 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:45:33.691 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:45:33.691 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:45:33.691 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 13:47:33.824 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 13:47:33.824 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 13:47:33.825 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 13:47:33.825 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 13:47:33.825 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 13:47:33.825 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 15:43:45.366 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改满电数值为100%，有效值50-100开始用例通用校验和特有校验
+2025-06-11 15:43:45.366 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-11 15:43:45.366 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_full_percent': 95}, 'driver_setting': {}}
+2025-06-11 15:43:45.367 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 15:43:45.367 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 15:43:45.367 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 15:43:46.503 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改再次充电数值为90%开始用例通用校验和特有校验
+2025-06-11 15:43:46.504 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-11 15:43:46.504 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'power_drop_recharge_threshold': 90}, 'driver_setting': {}}
+2025-06-11 15:43:46.504 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 15:43:46.505 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 15:43:46.505 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 15:43:47.628 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改补给再次开始任务电量为50%，有效值50-100开始用例通用校验和特有校验
+2025-06-11 15:43:47.629 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-11 15:43:47.629 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_resume_task_soc': 50}, 'driver_setting': {}}
+2025-06-11 15:43:47.629 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 15:43:47.629 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 15:43:47.629 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 15:43:48.762 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水整体加水超时时间为10分钟，最小15？开始用例通用校验和特有校验
+2025-06-11 15:43:48.762 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-11 15:43:48.762 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_over_times_min': 15}, 'driver_setting': {}}
+2025-06-11 15:43:48.762 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 15:43:48.763 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 15:43:48.763 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 15:43:49.899 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水液位无变化超时时间为2分钟，有效值1-10开始用例通用校验和特有校验
+2025-06-11 15:43:49.899 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-11 15:43:49.899 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_check_clean_water_level_times_min': 2}, 'driver_setting': {}}
+2025-06-11 15:43:49.899 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 15:43:49.899 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 15:43:49.900 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 15:43:51.028 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改清水告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-11 15:43:51.028 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-11 15:43:51.028 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_clean_height': 10}, 'driver_setting': {}}
+2025-06-11 15:43:51.028 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 15:43:51.029 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 15:43:51.029 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 15:43:52.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改污水告警量为70%，防止排污溢出开始用例通用校验和特有校验
+2025-06-11 15:43:52.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-11 15:43:52.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_sewage_height': 60}, 'driver_setting': {}}
+2025-06-11 15:43:52.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 15:43:52.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 15:43:52.160 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 15:43:53.285 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:37 - 获取当前Mcu配置-修改任务电量告警量为10%，有效值5-50开始用例通用校验和特有校验
+2025-06-11 15:43:53.285 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:38 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/device/setting_set
+2025-06-11 15:43:53.286 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:39 - 请求入参为:{'reset': False, 'business_setting': {'supply_soc': 10}, 'driver_setting': {}}
+2025-06-11 15:43:53.286 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:40 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 15:43:53.286 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:45 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 15:43:53.287 | INFO     | test_case.test_setting.test_get_mcu_setting:test_get_mcu_setting:50 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 17:48:11.349 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 17:48:11.349 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 17:48:11.350 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 17:48:11.350 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 17:48:11.350 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 17:48:11.350 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 17:49:41.703 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 17:49:41.704 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 17:49:41.704 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 17:49:41.705 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 17:49:41.706 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 17:49:41.706 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 17:51:11.860 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 17:51:11.861 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 17:51:11.861 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 17:51:11.861 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 17:51:11.862 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 17:51:11.862 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 17:52:42.015 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 17:52:42.015 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 17:52:42.016 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 17:52:42.016 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 17:52:42.016 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 17:52:42.016 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 17:54:12.156 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 17:54:12.157 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 17:54:12.157 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 17:54:12.157 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 17:54:12.158 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 17:54:12.158 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 17:55:42.293 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 17:55:42.293 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 17:55:42.293 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 17:55:42.294 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 17:55:42.294 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 17:55:42.294 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 17:57:12.434 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 17:57:12.435 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 17:57:12.435 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 17:57:12.435 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 17:57:12.436 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 17:57:12.436 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 17:58:42.584 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 17:58:42.584 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 17:58:42.585 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 17:58:42.586 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 17:58:42.586 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 17:58:42.586 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:00:12.725 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:00:12.725 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:00:12.725 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:00:12.726 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 18:00:12.727 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:00:12.727 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:01:42.873 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:01:42.874 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:01:42.874 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:01:42.874 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 18:01:42.874 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:01:42.874 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:06:21.726 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:06:21.726 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:06:21.726 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:06:21.727 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 18:06:21.727 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:06:21.727 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:07:51.875 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:07:51.875 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:07:51.876 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:07:51.876 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 18:07:51.877 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:07:51.877 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:09:22.035 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:09:22.035 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:09:22.036 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:09:22.037 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 18:09:22.037 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:09:22.038 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:10:53.281 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:10:53.282 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:10:53.282 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:10:53.282 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:10:53.282 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:10:53.283 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:10:53.777 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:10:53.778 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:10:53.778 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:10:53.778 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 18:10:53.778 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:10:53.779 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:23.924 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:23.924 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:23.924 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:23.925 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:23.925 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:23.925 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:24.074 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:24.074 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:24.075 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:24.075 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:24.075 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:24.075 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:24.257 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:24.257 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:24.257 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:24.258 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:24.259 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:24.259 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:24.422 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:24.423 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:24.423 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:24.423 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:24.424 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:24.424 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:24.572 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:24.573 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:24.574 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:24.574 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:24.574 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:24.575 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:24.733 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:24.733 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:24.733 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:24.734 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:24.734 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:24.734 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:24.911 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:24.911 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:24.911 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:24.912 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:24.912 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:24.912 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:25.081 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:25.082 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:25.082 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:25.082 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:25.082 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:25.083 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:25.233 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:25.234 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:25.234 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:25.234 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:25.234 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:25.235 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:25.391 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:25.391 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:25.392 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:25.392 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:25.392 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:25.393 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:25.546 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:25.546 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:25.548 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:25.548 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:25.548 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:25.548 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:25.717 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:25.717 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:25.718 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:25.718 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:25.719 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:25.719 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:25.866 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:25.866 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:25.866 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:25.867 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:25.867 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:25.867 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:26.045 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:26.046 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:26.046 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:26.047 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:26.047 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:26.048 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:12:26.201 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:12:26.202 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:12:26.203 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:12:26.203 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:12:26.203 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:12:26.203 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:13:27.334 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:13:27.335 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:13:27.335 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:13:27.335 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 18:13:27.336 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:13:27.336 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:14:57.485 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:14:57.485 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:14:57.487 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:14:57.487 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":false,"code":801,"message":"对桩未在空闲状态，开始对桩失败","data":null}
+2025-06-11 18:14:57.487 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:14:57.487 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:14:57.996 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:14:57.996 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:14:57.997 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:14:57.997 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 18:14:57.997 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:14:57.997 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验
+2025-06-11 18:16:28.143 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:39 - 手动回桩开始用例通用校验和特有校验
+2025-06-11 18:16:28.143 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:40 - 请求url地址为：http://192.168.12.1:8090/sc80_gateway/nav/point
+2025-06-11 18:16:28.143 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:41 - 请求入参为:{'map_id': 72, 'point_type': 'POINT_STATION'}
+2025-06-11 18:16:28.143 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:42 - 返回消息体为：{"success":true,"code":200,"message":"success","data":null}
+2025-06-11 18:16:28.144 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:47 - 未设置单独返参，使用通用返参报文进行校验
+2025-06-11 18:16:28.144 | INFO     | test_case.test_nav_point.test_nav_point:test_nav_point:52 - 未设置返参校验级别，使用最高级别进行报文校验

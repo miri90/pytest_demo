@@ -1,0 +1,23 @@
+﻿{
+  "testcase": [
+    {
+      "title": "创建任务",
+      "sleep_time": 1,
+      "data": {
+        "data":{
+          "name": "get_fun_date_num('自动任务')",
+          "qr_code": "",
+          "mode": "CLEAN_MODE_NORMAL",
+          "map_id": "select id from map where name ='预置地图_pre';",
+          "path_id": "get_fun_path_id(\"select id from path where map_id=(select id from map where name ='预置地图_pre');\")",
+          "cycle": 1
+        }
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ]
+}

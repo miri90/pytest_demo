@@ -1,0 +1,143 @@
+{
+  "uid" : "ab17fc5a4eb3bca4b216b548c7f9fcbc",
+  "children" : [ {
+    "name" : "PC-20250113YFOD",
+    "children" : [ {
+      "name" : "22472-MainThread",
+      "children" : [ {
+        "name" : "更新障碍物-5F",
+        "uid" : "741e3f5960b78af6",
+        "parentUid" : "738b2b7c54a0bc7fc595ee352925c354",
+        "status" : "passed",
+        "time" : {
+          "start" : 1754372821928,
+          "stop" : 1754372828649,
+          "duration" : 6721
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'title': '更新障碍物-5F', 'sleep_time': 1, 'data': {'map_id': \"select id from map where name ='预置地图_pre';\", 'data': {'AREA_DECELERATE': [{'id': -283789512, 'isShow': True, 'name': '减速区1', 'position': [-1.47856, 8.84864, 2.73973, 8.84864, 3.01634, 3.3856, -1.82433, 3.66221], 'pushdata': [[419.44, 616.826], [503.806, 616.826], [509.339, 726.087], [412.525, 720.555]], 'tag': 'AREA_DECELERATE', 'type': 'area'}], 'AREA_DISPATCH': [{'id': -283741183, 'isShow': True, 'name': '调度区1', 'position': [22.3099, 10.0934, 22.0333, 2.97069, 34.1349, 3.2473, 33.9966, 10.3008], 'pushdata': [[895.209, 591.931], [889.677, 734.385], [1131.71, 728.853], [1128.94, 587.782]], 'tag': 'AREA_DISPATCH', 'type': 'area'}], 'AREA_DUMP': [{'id': -283777547, 'isShow': True, 'name': '地堆区1', 'position': [-1.82433, 2.97069, 3.84617, 3.10899, 4.12278, -16.7378, -2.4467, -17.2218], 'pushdata': [[412.525, 734.385], [525.935, 731.619], [531.467, 1128.55], [400.078, 1138.24]], 'tag': 'AREA_DUMP', 'type': 'area'}], 'AREA_FORBIDEN': [{'id': -284043659, 'isShow': True, 'name': '禁行区1', 'position': [6.0693, 1.3543, 17.1259, 1.2328, 17.3081, -7.576, 6.0693, -7.87975], 'pushdata': [[570.398, 766.713], [791.529, 769.143], [795.174, 945.319], [570.398, 951.394]], 'tag': 'AREA_FORBIDEN', 'type': 'area'}, {'id': -283946101, 'isShow': True, 'name': '禁行区2', 'position': [-4.86288, 11.3156, -4.25754, 10.5268, 34.4661, 10.9581, 34.6817, -17.0141, -4.0727, -17.4454, -4.22673, 10.496, -4.91665, 11.3672, -4.44237, -18.3696, 7.26405, -18.2463, 35.4211, -17.7226, 34.9282, 11.7591], 'pushdata': [[351.754, 567.487], [363.861, 583.262], [1138.33, 574.637], [1142.65, 1134.08], [367.558, 1142.71], [364.477, 583.879], [350.679, 566.456], [360.164, 1161.19], [594.293, 1158.73], [1157.43, 1148.25], [1147.58, 558.617]], 'tag': 'AREA_FORBIDEN', 'type': 'area'}], 'AREA_MOVE': [{'id': -283818945, 'isShow': True, 'name': '可移动物体区1', 'position': [21.2726, 2.69408, 31.9912, 2.41747, 32.0604, -9.61506, 21.2726, -9.61506], 'pushdata': [[874.463, 739.918], [1088.84, 745.45], [1090.22, 986.1], [874.463, 986.1]], 'tag': 'AREA_MOVE', 'type': 'area'}], 'AREA_NARROW_ALLEYWAY': [{'id': -283765316, 'isShow': True, 'name': '窄巷道1', 'position': [20.3045, 2.90153, 32.7519, 3.31645, 32.821, -12.1045, 20.3045, -12.4503], 'pushdata': [[855.101, 735.768], [1104.05, 727.47], [1105.43, 1035.89], [855.101, 1042.81]], 'tag': 'AREA_NARROW_ALLEYWAY', 'type': 'area'}], 'AREA_NO_WASH': [{'id': -283864547, 'isShow': True, 'name': '禁洗区1', 'position': [7.02718, 7.25814, 16.916, 7.39644, 17.1234, 3.45475, 6.95803, 3.2473], 'pushdata': [[589.555, 648.636], [787.331, 645.87], [791.481, 724.704], [588.172, 728.853]], 'tag': 'AREA_NO_WASH', 'type': 'area'}, {'id': -283804379, 'isShow': True, 'name': '禁洗区2', 'position': [16.916, 7.18898, 22.1024, 7.53475, 21.6875, 3.3856, 17.1234, 3.31645], 'pushdata': [[787.331, 650.019], [891.06, 643.104], [882.762, 726.087], [791.481, 727.47]], 'tag': 'AREA_NO_WASH', 'type': 'area'}], 'AREA_SLOPE': [{'id': -283841684, 'isShow': True, 'name': '坡道区域1', 'position': [4.12278, 7.32729, 6.88888, 7.32729, 6.88888, 3.3856, 4.12278, 3.3856], 'pushdata': [[531.467, 647.253], [586.789, 647.253], [586.789, 726.087], [531.467, 726.087]], 'speed': 2, 'tag': 'AREA_SLOPE', 'type': 'area'}], 'AREA_WIDE_ALLEYWAY': [{'id': -283753459, 'isShow': True, 'name': '宽巷道1', 'position': [9.51667, -9.75336, 9.58582, -16.6686, 31.3688, -16.9452, 31.1614, -9.47675], 'pushdata': [[639.345, 988.866], [640.728, 1127.17], [1076.39, 1132.7], [1072.24, 983.334]], 'tag': 'AREA_WIDE_ALLEYWAY', 'type': 'area'}], 'POINT_STATION': [{'angle': -3.12917, 'flag': False, 'id': -284078493, 'isShow': True, 'name': '9', 'position': [0.0693109, -3.11594, -3.12917], 'pushdata': [[450.398, 856.118]], 'tag': 'POINT_STATION', 'type': 'poi', 'x': 0.0693109, 'y': -3.11594}]}}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+      }, {
+        "name" : "设置工作站",
+        "uid" : "70e2f6c9f1550b23",
+        "parentUid" : "738b2b7c54a0bc7fc595ee352925c354",
+        "status" : "passed",
+        "time" : {
+          "start" : 1754372842614,
+          "stop" : 1754372847773,
+          "duration" : 5159
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'title': '设置工作站', 'sleep_time': 1, 'data': {'map_id': \"select id from map where name ='预置地图_pre';\", 'data': {'POINT_STATION': [{'name': '9', 'type': 'poi', 'tag': 'POINT_STATION', 'position': [0.202133, -3.05994, -3.09959], 'positionPic': None, 'x': 453.054, 'y': 854.998, 'flag': False}]}}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+      }, {
+        "name" : "地图重定位",
+        "uid" : "9e465d73ad4af0fb",
+        "parentUid" : "738b2b7c54a0bc7fc595ee352925c354",
+        "status" : "passed",
+        "time" : {
+          "start" : 1754372828662,
+          "stop" : 1754372842603,
+          "duration" : 13941
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'title': '地图重定位', 'sleep_time': 10, 'data': {'position': [0.6901951709769669, -4.523198835763317, 3.1373969233934638], 'mapId': \"select id from map where name ='预置地图_pre';\"}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+      }, {
+        "name" : "test_map_create",
+        "uid" : "f22d95460f4c5fea",
+        "parentUid" : "738b2b7c54a0bc7fc595ee352925c354",
+        "status" : "passed",
+        "time" : {
+          "start" : 1754372719078,
+          "stop" : 1754372796715,
+          "duration" : 77637
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "创建地图",
+        "uid" : "2ff01d0ecf6d5ded",
+        "parentUid" : "738b2b7c54a0bc7fc595ee352925c354",
+        "status" : "passed",
+        "time" : {
+          "start" : 1754372796732,
+          "stop" : 1754372808184,
+          "duration" : 11452
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'title': '创建地图', 'sleep_time': 10, 'data': {'command': 'START'}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+      }, {
+        "name" : "切换地图",
+        "uid" : "efbc2a29e652182b",
+        "parentUid" : "738b2b7c54a0bc7fc595ee352925c354",
+        "status" : "passed",
+        "time" : {
+          "start" : 1754372814970,
+          "stop" : 1754372821919,
+          "duration" : 6949
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'title': '切换地图', 'sleep_time': 1, 'data': {'id': \"select id from map where name ='预置地图_pre';\"}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+      }, {
+        "name" : "保存地图",
+        "uid" : "8803848cc4d2a5ac",
+        "parentUid" : "738b2b7c54a0bc7fc595ee352925c354",
+        "status" : "passed",
+        "time" : {
+          "start" : 1754372808196,
+          "stop" : 1754372814961,
+          "duration" : 6765
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'title': '保存地图', 'sleep_time': 1, 'data': {'building': '霞智科技C17', 'floor': '5F', 'map_name': 'get_fun_date_num()'}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+      }, {
+        "name" : "创建任务",
+        "uid" : "27f59371a250caa0",
+        "parentUid" : "738b2b7c54a0bc7fc595ee352925c354",
+        "status" : "passed",
+        "time" : {
+          "start" : 1754372859549,
+          "stop" : 1754372868204,
+          "duration" : 8655
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'title': '创建任务', 'sleep_time': 1, 'data': {'data': {'name': \"get_fun_date_num('自动任务')\", 'qr_code': '', 'mode': 'CLEAN_MODE_NORMAL', 'map_id': \"select id from map where name ='预置地图_pre';\", 'path_id': 'get_fun_path_id(\"select id from path where map_id=(select id from map where name =\\'预置地图_pre\\');\")', 'cycle': 1}}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+      }, {
+        "name" : "路径规划-矩形",
+        "uid" : "94557b5418711919",
+        "parentUid" : "738b2b7c54a0bc7fc595ee352925c354",
+        "status" : "passed",
+        "time" : {
+          "start" : 1754372847783,
+          "stop" : 1754372859531,
+          "duration" : 11748
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'title': '路径规划-矩形', 'sleep_time': 1, 'data': {'map_id': \"select id from map where name ='预置地图_pre';\", 'name': '路径名称', 'path_id': -1, 'plan_type': 'TYPE_GONG', 'path_type': 'DRAW_AREA', 'area': [-1.87068, 8.71403, 3.35385, 8.71403, 2.56409, -13.7636, -1.93143, -13.7636], 'visible': 1}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+      } ],
+      "uid" : "738b2b7c54a0bc7fc595ee352925c354"
+    } ],
+    "uid" : "ff9db7fcdda0618a6cd5db34b7cb4262"
+  }, {
+    "name" : "手动回桩",
+    "uid" : "7102288ab428441f",
+    "parentUid" : "ab17fc5a4eb3bca4b216b548c7f9fcbc",
+    "status" : "passed",
+    "time" : {
+      "start" : 1754372868213,
+      "stop" : 1754372899429,
+      "duration" : 31216
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "{'title': '手动回桩', 'sleep_time': 90, 'data': {'map_id': \"select id from map where name ='预置地图_pre';\", 'point_type': 'POINT_STATION'}, 'result_info': {'equals': {'校验code是否是200': [200, 'code']}}}" ]
+  } ],
+  "name" : "timeline"
+}

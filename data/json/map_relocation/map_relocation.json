@@ -1,0 +1,18 @@
+﻿{
+  "testcase": [
+    {
+      "title": "地图重定位",
+      "sleep_time": 10,
+      "data":
+      {
+        "position":[0.6901951709769669,-4.523198835763317,3.1373969233934638],
+        "mapId": "select id from map where name ='预置地图_pre';"
+      },
+      "result_info": {
+        "equals": {
+          "校验code是否是200": [200, "code"]
+        }
+      }
+    }
+  ]
+}

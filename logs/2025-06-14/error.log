@@ -1,0 +1,12 @@
+2025-06-14 13:18:01.656 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:18:01.656 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from map where name not like 'auto%' order by update_time desc;
+2025-06-14 13:18:01.695 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:18:01.695 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from task where map_id=(select id from map where name not like 'auto%' order by update_time desc limit 1) order by update_time desc;
+2025-06-14 13:18:01.698 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:18:01.699 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from task where map_id=(select id from map where name not like 'auto%' order by update_time desc limit 1) order by update_time desc;
+2025-06-14 13:20:21.061 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:20:21.062 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from map where name not like 'auto%' order by update_time desc;
+2025-06-14 13:20:21.098 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:20:21.098 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from task where map_id=(select id from map where name not like 'auto%' order by update_time desc limit 1) order by update_time desc;
+2025-06-14 13:20:21.101 | ERROR    | util.pgsql_util:query_str:37 - sql执行失败，报错信息database disk image is malformed
+2025-06-14 13:20:21.102 | ERROR    | util.pgsql_util:query_str:38 - 执行sql是select id from task where map_id=(select id from map where name not like 'auto%' order by update_time desc limit 1) order by update_time desc;

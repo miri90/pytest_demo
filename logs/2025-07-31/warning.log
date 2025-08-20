@@ -1,0 +1,6 @@
+2025-07-31 13:35:04.491 | ERROR    | util.Assert_util:check_res_universal:139 - 选择地图,查询全部地图设置了不校验返回参数，请关注
+2025-07-31 13:35:05.625 | ERROR    | util.Assert_util:check_res_universal:139 - 选择地图,查询楼层设置了不校验返回参数，请关注
+2025-07-31 13:35:06.756 | ERROR    | util.Assert_util:check_res_universal:139 - 选择地图,查询地图名称信息设置了不校验返回参数，请关注
+2025-07-31 15:44:21.015 | ERROR    | util.Assert_util:check_res_universal:139 - 选择地图,查询全部地图设置了不校验返回参数，请关注
+2025-07-31 15:44:22.197 | ERROR    | util.Assert_util:check_res_universal:139 - 选择地图,查询楼层设置了不校验返回参数，请关注
+2025-07-31 15:44:23.367 | ERROR    | util.Assert_util:check_res_universal:139 - 选择地图,查询地图名称信息设置了不校验返回参数，请关注

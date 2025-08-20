@@ -1,0 +1,9 @@
+2025-07-24 13:42:13.292 | ERROR    | util.ForRunShell:ssh_sql:144 - 发生错误: [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。
+2025-07-24 13:42:13.293 | ERROR    | util.json_util:convert_json:48 - path_plan\path_plan.json文件中的函数转换失败，请检查'NoneType' object has no attribute 'isdigit'
+2025-07-24 16:36:38.561 | ERROR    | util.ForRunShell:ssh_sql:144 - 发生错误: timed out
+2025-07-24 16:59:13.704 | ERROR    | util.ForRunShell:ssh_sql:144 - 发生错误: timed out
+2025-07-24 16:59:13.704 | ERROR    | util.json_util:convert_json:50 - task_create\task_create.json文件中的函数转换失败，请检查'NoneType' object has no attribute 'split'
+2025-07-24 17:01:35.140 | ERROR    | util.ForRunShell:ssh_sql:144 - 发生错误: timed out
+2025-07-24 17:01:35.140 | ERROR    | util.json_util:convert_json:50 - task_create\task_create.json文件中的函数转换失败，请检查'NoneType' object has no attribute 'isdigit'
+2025-07-24 17:14:14.643 | ERROR    | util.ForRunShell:ssh_sql:144 - 发生错误: timed out
+2025-07-24 17:14:14.643 | ERROR    | util.json_util:convert_json:50 - task_create\task_create.json文件中的函数转换失败，请检查'NoneType' object has no attribute 'split'

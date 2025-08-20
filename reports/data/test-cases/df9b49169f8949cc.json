@@ -1,0 +1,86 @@
+{
+  "uid" : "df9b49169f8949cc",
+  "name" : "test_map_create",
+  "fullName" : "test_case.test_map.test_pre_map.Test_pre_map#test_map_create",
+  "historyId" : "077fad1cabb7731983ef858dfdc31080",
+  "time" : {
+    "start" : 1754026842116,
+    "stop" : 1754026919457,
+    "duration" : 77341
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "change_wifi",
+    "time" : {
+      "start" : 1754026842115,
+      "stop" : 1754026842115,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "地图管理"
+  }, {
+    "name" : "epic",
+    "value" : "T810自动化"
+  }, {
+    "name" : "story",
+    "value" : "预置地图"
+  }, {
+    "name" : "tag",
+    "value" : "run(order=1)"
+  }, {
+    "name" : "tag",
+    "value" : "business"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case.test_map"
+  }, {
+    "name" : "suite",
+    "value" : "test_pre_map"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_pre_map"
+  }, {
+    "name" : "host",
+    "value" : "PC-20250113YFOD"
+  }, {
+    "name" : "thread",
+    "value" : "12248-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_map.test_pre_map"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "business", "run(order=1)" ]
+  },
+  "source" : "df9b49169f8949cc.json",
+  "parameterValues" : [ ]
+}
